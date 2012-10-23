@@ -5,7 +5,7 @@ Using RoboSpice is easy. We hope to provide an intuitive interface to RoboSpice.
 
 Here is a small example (a snippet from the RoboSpice Motivations app) : 
 
-````java
+```java
     // ============================================================================================
     // ACTIVITY CLASS, can subclass any class, just a few line of boiler plate code to add to your common super class
     // could be a Service, an Application, any context.
@@ -24,7 +24,7 @@ Here is a small example (a snippet from the RoboSpice Motivations app) :
         getContentManager().execute( weatherRequest, "75000.weather", DurationInMillis.ONE_DAY, new WeatherRequestListener() );        
     }
 
-````
+```
 
 
 And the request class for the POJO simply looks like : 
