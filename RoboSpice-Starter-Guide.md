@@ -1,6 +1,8 @@
 Getting Started
 ---------------
 
+(The starter guide needs a refresh, it dates back to V1.0, it will be updated on October 24th).
+
 Using RoboSpice is easy. We hope to provide an intuitive interface to RoboSpice.
 
 Here is a small example (a snippet from the RoboSpice Motivations app) : 
@@ -97,7 +99,7 @@ The following examples, illustrate IDE configurations when using both json and s
     * robospice-spring-android-x.x.x.jar
 * Using Maven Android Plugin :: Add this dependencies to your pom :
 
-````xml
+```xml
 <dependency>
         <groupId>com.octo.android.robospice</groupId>
         <artifactId>robospice-json</artifactId>
