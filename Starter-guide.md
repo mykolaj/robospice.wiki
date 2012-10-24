@@ -10,20 +10,22 @@ Configuring your project
 
 Basically, you will want to add the RoboSpice library from maven central using this in your pom.xml file : 
 
+```xml
 		<dependency>
 			<groupId>com.octo.android.robospice</groupId>
 			<artifactId>robospice</artifactId>
 			<version>${robospice.version}</version>
 		</dependency>
-
+```
 If you want to perform REST requests (using spring android), then you will add this instead : 
 
+```xml
 		<dependency>
 			<groupId>com.octo.android.robospice</groupId>
 			<artifactId>robospice-spring-android</artifactId>
 			<version>${robospice.version}</version>
 		</dependency>
-
+```
 Now, you decide what kind of caching format you want to use : 
 
 Use one of these dependencies or a combination of them (version of dependencies are provided in [the pom file of robospice-parent project](https://github.com/octo-online/robospice/blob/master/pom.xml):
@@ -69,7 +71,7 @@ Use one of these dependencies or a combination of them (version of dependencies 
 #### for ORMLite support : 
 
 ```xml
-	<dependency>
+        <dependency>
             <groupId>com.j256.ormlite</groupId>
             <artifactId>ormlite-core</artifactId>
         </dependency>
@@ -80,7 +82,7 @@ Use one of these dependencies or a combination of them (version of dependencies 
 ```
 ### Under Eclipse
 
-Add the RoboSpice jars [from the download section](https://github.com/octo-online/robospice/downloads) to your libs folder. 
+Add the RoboSpice jars [from the download section](https://github.com/octo-online/robospice/downloads) to your libs folder. Also add the jars of the librairies mentioned above according to the cache formats you want to use.
 
 ### Under IntelliJ
 
