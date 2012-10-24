@@ -1,1 +1,1 @@
-ed
+[Welcome to RoboSpice Wiki !](https://github.com/octo-online/robospice/wiki/Welcome-to-RoboSpice-wiki-!)
