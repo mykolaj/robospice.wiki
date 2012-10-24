@@ -1,0 +1,1 @@
+<img src="https://raw.github.com/octo-online/robospice/master/gfx/RoboSpice-InfoGraphics.png"/>
