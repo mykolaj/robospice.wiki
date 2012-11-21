@@ -71,15 +71,13 @@ Using Simple XML Serializer
 
 ```xml
 ### Simple XML SERIALIZER SETTINGS
-
 -keepclassmembers,allowobfuscation class * {
     @org.simpleframework.xml.* <fields>;
     @org.simpleframework.xml.* <init>(...);
 }
 ```
 
-Thanks to Vincent Lemeunier for helping us building this page.
-
+Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
 
 
 
