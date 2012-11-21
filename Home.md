@@ -5,6 +5,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 *  [Understand the basics of RoboSpice in 30 seconds](https://github.com/octo-online/robospice/wiki/Understand-the-basics-of-RoboSpice-in-30-seconds)
 *  [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
 * [Testing a RoboSpice request](https://github.com/octo-online/robospice/wiki/Testing-a-RoboSpice-request)
+* [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
 
 Project links : 
 
