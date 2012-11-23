@@ -1,26 +1,35 @@
-This page explains how to set up RoboSpice without for non Maven developers.
+This page explains how to set up RoboSpice without Maven for non-Maven developers.
 
-If you don't use Maven, but a more traditional configuration for Android, optional dependencies of Maven can be difficult to understand. 
+If you don't use Maven, but a more traditional configuration for Android, optional dependencies of Maven can be difficult to understand.
 
-Basically, RoboSpice has only one mandatory depends on Guava right now. Guava can look big (around 1 Mb) and we suggest to use Proguard to shrink it. Proguard will remove all unused parts of Guava in your app in release mode. Once shrinked, this dependency is about a few kilobytes. The wiki page : [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects) helps you to setup Proguard when using RoboSpice.
+Here is the structure of the RoboSpice modules, \\- means "depends on", (*) means "mandatory" :
+`com.octo.android.robospice:robospice-spring-android:jar       `
 
-If you setup RoboSpice without Maven, you have to download Guava'jar. The version of Guava to use is given as a property inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
+`\- com.octo.android.robospice:robospice:jar (*)     `
 
-The RoboSpice cache module offers different **optional** dependencies. You should not import all of them but only the dependencies you need. For instance if you use Jackson, then add Jackson'jar (and all its dependencies) to you libs folder.  The version of these optional dependencies are given as properties inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
+`\--- com.octo.android.robospice:robospice-cache:jar (*)  `
+
+Then, RoboSpice has also some external dependencies. You will need to download jars (listed below) and **put them in your libs folder**. Beware, without maven, you will need to download manually not only the library jars but also their dependencies.
+
+The only one mandatory right now is Guava. Guava can look big (around 1 Mb) and we suggest to use Proguard to shrink it. Proguard will remove all unused parts of Guava in your app in release mode. Once shrinked, this dependency is about a few kilobytes. The wiki page : [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects) helps you to setup Proguard when using RoboSpice.
+
+If you setup RoboSpice without Maven, you have to download Guava'jar [here](http://search.maven.org/#browse%7C1134392170). The version of Guava to use is given as a property inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
+
+The RoboSpice cache module (robospice-cache) offers different **optional** dependencies. You should not import all of them but only the dependencies you need. For instance if you use Jackson, then add Jackson'jar (and all its dependencies) to you libs folder. The version of these optional dependencies are given as properties inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
 
 This applies to :
 
- * Jackson
- * Gson
- * Simple XML Serializer
- * OrmLite 
+ * Jackson (available [here](http://search.maven.org/#browse%7C415475275))
+ * Gson (available [here](http://search.maven.org/#browse%7C472424538))
+ * Simple XML Serializer (available [here](http://search.maven.org/#browse%7C1682858117))
+ * OrmLite  (available [here](http://search.maven.org/#browse%7C-373619153))
  
 In the same way, you can use one of the REST modules of RoboSpice. In that case, you must add the associated librairies jars to your libs folder (and their dependencies). This applies to : 
 
- * Spring Android
- * Google Http Client
+ * For robospice-spring-android, Spring Android is necessary (available [here](http://search.maven.org/#browse%7C628344209))
+ * For robospice-google-http-client, Google Http Client is necessary (available [here](http://search.maven.org/#browse%7C187364359))
 
-If you are not famililar with Maven, you can still it install it, clone RoboSpice GitHub repo and issue the command in the parent folder of RoboSpice : 
+If you are not famililar with Maven, you can still install it, clone RoboSpice GitHub repo and type the command in the parent folder of RoboSpice : 
 
     mvn dependency:tree 
 
