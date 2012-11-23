@@ -6,6 +6,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 *  [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
 * [Testing a RoboSpice request](https://github.com/octo-online/robospice/wiki/Testing-a-RoboSpice-request)
 * [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
+* [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
 
 Project links : 
 
