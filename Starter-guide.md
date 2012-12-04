@@ -91,7 +91,7 @@ Use one of these dependencies or a combination of them (versions of dependencies
 ```
 ### Under Eclipse
 
-Add the RoboSpice jars [from the download section](https://github.com/octo-online/robospice/downloads) to your libs folder. Also add the jars of the librairies mentioned above according to the cache formats you want to use. You will also need to add the jars of Guava.
+Add the RoboSpice jars [from the download section](https://github.com/octo-online/robospice/downloads) to your libs folder. Also add the jars of the librairies mentioned above according to the cache formats you want to use. You will also need to add the jars of Guava (below 1.3.0) or Apache Commons IO (after 1.3.0, included).
 
 Use one of these dependencies or a combination of them (versions of dependencies are provided in [the pom file of robospice-parent project](https://github.com/octo-online/robospice/blob/master/pom.xml).
 
