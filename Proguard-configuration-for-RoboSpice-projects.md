@@ -77,8 +77,6 @@ Using Simple XML Serializer
 }
 ```
 
-Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
-
 Using Google Http Java Client
 =============================
 
@@ -100,3 +98,5 @@ Snippet from [Google Http Java Client setup wiki page](http://code.google.com/p/
 # See https://groups.google.com/forum/#!topic/guava-discuss/YCZzeCiIVoI
 -dontwarn com.google.common.collect.MinMaxPriorityQueue
 ```
+
+Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
