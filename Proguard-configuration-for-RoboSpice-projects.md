@@ -1,4 +1,4 @@
-Some comments let us think that not all Android Coders know that Proguard is a default Android SDK tool. You can use it to shrink, shorten, obfuscate your Android apps. The APK size will be reduced, the classes will load faster into a Dalvik VM.
+Some comments let us think that not all Android Coders know that Proguard is a [standard Android SDK tool](http://developer.android.com/tools/help/proguard.html). You can use it to shrink, shorten, obfuscate your Android apps. The APK size will be reduced, the classes will load faster into a Dalvik VM.
 
 This page is dedicated to configuring Proguard to build apps based on RoboSpice in release mode.
 
