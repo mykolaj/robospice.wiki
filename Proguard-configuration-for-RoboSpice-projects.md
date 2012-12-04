@@ -79,5 +79,24 @@ Using Simple XML Serializer
 
 Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
 
+Using Google Http Java Client
+=============================
 
+Snippet from [Google Http Java Client setup wiki page](http://code.google.com/p/google-http-java-client/wiki/Setup): 
 
+```xml
+# Needed by google-api-client to keep generic types and @Key annotations accessed via reflection
+
+-keepclassmembers class * {
+  @com.google.api.client.util.Key <fields>;
+}
+
+-keepattributes Signature,RuntimeVisibleAnnotations,AnnotationDefault
+
+# Needed by Guava
+
+-dontwarn sun.misc.Unsafe
+
+# See https://groups.google.com/forum/#!topic/guava-discuss/YCZzeCiIVoI
+-dontwarn com.google.common.collect.MinMaxPriorityQueue
+```
