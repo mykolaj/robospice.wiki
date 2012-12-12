@@ -11,9 +11,11 @@ Here is the structure of the RoboSpice modules, \\- means "depends on", (*) mean
 
 Then, RoboSpice has also some external dependencies. You will need to download jars (listed below) and **put them in your libs folder**. Beware, without maven, you will need to download manually not only the library jars but also their dependencies.
 
-The only one mandatory right now is Guava. Guava can look big (around 1 Mb) and we suggest to use Proguard to shrink it. Proguard will remove all unused parts of Guava in your app in release mode. Once shrinked, this dependency is about a few kilobytes. The wiki page : [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects) helps you to setup Proguard when using RoboSpice.
+At the moment there are two mandatory dependencies: `Apache Commons IO` and `Apache Commons Lang`. 
 
-If you setup RoboSpice without Maven, you have to download Guava'jar [here](http://search.maven.org/#browse%7C1134392170). The version of Guava to use is given as a property inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
+If you setup RoboSpice without Maven, you have to download manually Apache Commons IO'jar [here](http://search.maven.org/#browse%7C1036883079) and Apache Commons Lang'jar [here](http://search.maven.org/#browse%7C453949260). The version to use is given as a property inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
+
+Those jars are lightweight but you can still shrink the total size of you apk using Proguard. The wiki page: [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects) helps you to setup it when using RoboSpice.
 
 The RoboSpice cache module (robospice-cache) offers different **optional** dependencies. You should not import all of them but only the dependencies you need. For instance if you use Jackson, then add Jackson'jar (and all its dependencies) to you libs folder. The version of these optional dependencies are given as properties inside [the parent pom.xml file of RoboSpice](https://github.com/octo-online/robospice/blob/master/pom.xml).
 
