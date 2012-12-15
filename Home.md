@@ -8,7 +8,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
 * [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
 * [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design_of_RoboSpice)
-* [Advanced RoboSpice usages and FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
+* [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 
 Project links : 
 
