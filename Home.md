@@ -9,7 +9,6 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
 * [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design_of_RoboSpice)
 * [Advanced RoboSpice usages](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages)
-* [F.A.Q.](https://github.com/octo-online/robospice/wiki/F.A.Q.)
 
 Project links : 
 
