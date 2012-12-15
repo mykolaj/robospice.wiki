@@ -15,5 +15,7 @@ Project links :
 
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
 * [RoboSpice Motivations app on Google Play Store](http://goo.gl/pzqH4)
+* [RoboSpice Fractal Explorer](https://play.google.com/store/apps/details?id=com.octo.android.robospice.sample.offline&feature=search_result#?t=W251bGwsMSwyLDEsImNvbS5vY3RvLmFuZHJvaWQucm9ib3NwaWNlLnNhbXBsZS5vZmZsaW5lIl0.) will give you an example of usage of RoboSpice to execute non-network related long running background tasks.
+
 
 More pages to come, propose new topics on [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice). 
