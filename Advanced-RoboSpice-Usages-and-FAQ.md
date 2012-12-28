@@ -41,3 +41,13 @@ Yes, you can, and that should be the best option around. RoboSpice has been desi
 To perform such a task using RoboSpice there are 2 steps to follow : 
  * build you request as usual but don't use any networking in the method "loadDataFromNetwork"
  * provide your Spice Service with a custom NetworkStateChecker that will always declare the network to be available. This way, RoboSpice will always execute your requests (usually, requests are simply discarded if network is not on).
+
+## How can I turn off RoboSpice debug logging ?
+
+RoboSpice ships with debug logging enabled to help you during development phase.
+If you want to turn it off just put this line of code in your SpiceManager subclass's constructor:
+
+```
+Ln.getConfig().setLoggingLevel(Log.ERROR);
+```
+ 
