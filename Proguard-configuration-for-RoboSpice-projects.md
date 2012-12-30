@@ -101,4 +101,25 @@ Snippet from [Google Http Java Client setup wiki page](http://code.google.com/p/
 -dontwarn com.google.common.collect.MinMaxPriorityQueue
 ```
 
+Using OrmLite
+=============
+
+OrmLite uses reflection, and as the [Proguard Manual](http://proguard.sourceforge.net/index.html#manual/introduction.html) explains, using Proguard can lead to problems where reflection is involved if not configured properly.  Since there is a trade-off between avoiding risk and gaining the benefits of using Proguard, your optimal solution may be heavily dependent on your particular situation.  This issue has been discussed in various online forums, and reviewing those discussions may be the best way for you to reach a decision regarding your own circumstances.
+
+Something like this might prevent errors while resulting in a significantly larger apk file:
+
+```xml
+-keep class com.j256.** { 
+     *; 
+} 
+```
+
+A more efficient result might be obtained by limiting the application of such options to only the classes or methods that are causing you difficulty.  Here are references to some of what has been said on this issue:
+
+* [Proguard Discussion, January 2011](http://sourceforge.net/p/proguard/discussion/182456/thread/6765bb69)
+* [OrmLite Users, January 2011](https://groups.google.com/forum/?fromgroups=#!topic/ormlite-user/CoAsyF9AOvE)
+* [OrmLite Users, May 2011](https://groups.google.com/forum/?fromgroups=#!topic/ormlite-user/2X1M9mRPKvY)
+* [OrmLite Android Users, December 2011](https://groups.google.com/forum/?fromgroups=#!topic/ormlite-android/Q_1BDKDBLdw)
+* [StackOverflow, March 2012](http://stackoverflow.com/questions/9853096/proguard-with-ormlite-on-android)
+
 Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
