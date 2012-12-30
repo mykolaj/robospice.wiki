@@ -4,9 +4,13 @@ However, we acknowledge that maven's learning curve is stiff and maven is not a 
 
 ```bash
 cd samples/robospice-sample-core
+#create ant files for current project
 android update project -p .
+#use maven to copy dependencies to the libs-for-ant folder
 mvn clean install -Pant
+#move all maven dependencies to the normal ant folder
 mv libs-for-ant libs
+#build the project with ant
 ant clean debug install
 ```
 
