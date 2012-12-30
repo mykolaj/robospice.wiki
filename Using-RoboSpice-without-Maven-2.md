@@ -16,4 +16,4 @@ ant clean debug install
 
 your project is then maven ready, the libs folder contains all needed dependencies to add robospice and extensions modules to your project.
 
-This method works for every sample project.
+This method works for every sample project. Once you got all the needed jar files, you can move them to your own projects.
