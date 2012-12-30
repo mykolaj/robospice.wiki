@@ -8,7 +8,7 @@ cd samples/robospice-sample-core
 android update project -p .
 #use maven to copy dependencies to the libs-for-ant folder
 mvn clean install -Pant
-#move all maven dependencies to the normal ant folder
+#move all maven dependencies to the libs folder for ant
 mv libs-for-ant libs
 #build the project with ant
 ant clean debug install
