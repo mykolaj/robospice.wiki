@@ -22,7 +22,7 @@ Use spiceManager.getDataFromCache() using the result type and the cache key as a
 
 ## How can I access HTTP headers using RoboSpice ? 
 
-The core of RoboSpice is dedicated to networking but no to HTTP. It is protocole-agnostic and that provides the ability to use RoboSpice for HTTP/SPDY/FTP/etc. networking.
+The core of RoboSpice is dedicated to networking but no to HTTP. It is protocol-agnostic and that provides the ability to use RoboSpice for HTTP/SPDY/FTP/etc. networking.
 
 If you decide to use a more specific technology in conjunction with RoboSpice for handling an HTTP scenario, such as Spring Android, Google Http Java Client, etc. they will provide you, or not, with the headers of the response. 
 
