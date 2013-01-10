@@ -6,8 +6,8 @@ RoboSpice usage
 Setup your project
 ==================
 
-* Setup for Maven users
-* Setup for Non-Maven users 
+* [Setup for Maven users](https://github.com/octo-online/robospice/wiki/Setup-for-Maven-users)
+* [Setup for Non-Maven users](https://github.com/octo-online/robospice/wiki/Setup-for-non-Maven-users)
 
 RoboSpice uses a modular architecture. It offers 3 main modules : 
 * robospice-cache that provides caching ;
