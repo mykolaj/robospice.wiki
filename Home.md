@@ -5,8 +5,8 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 ### For Developpers 
 * [Understand the basics of RoboSpice in 30 seconds](https://github.com/octo-online/robospice/wiki/Understand-the-basics-of-RoboSpice-in-30-seconds)
 * [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
-     ** Setup for Maven users
-     ** Setup for Non-Maven users 
+      * Setup for Maven users
+      * Setup for Non-Maven users 
 * [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
 * [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 
