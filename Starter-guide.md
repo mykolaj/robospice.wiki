@@ -3,8 +3,11 @@ You wanna see what RoboSpice looks like in action ? Great ! This is the page you
 RoboSpice usage 
 ---------------
 
-Configuring your project
-========================
+Setup your project
+==================
+
+     * Setup for Maven users
+     * Setup for Non-Maven users 
 
 RoboSpice uses a modular architecture. It offers 3 main modules : 
 * robospice-cache that provides caching ;
