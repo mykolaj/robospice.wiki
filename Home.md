@@ -13,7 +13,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
 
 ### For Contributors 
-* [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design_of_RoboSpice)
+* [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design-of-RoboSpice)
 * [Contribute to RoboSpice](https://github.com/octo-online/robospice/wiki/Contribute-to-RoboSpice)
 
 ### Project links
