@@ -3,7 +3,8 @@
 
 RoboSpice consists of different modules that are organized in layers, like an onion :
 
-![Overview of RoboSpice](https://raw.github.com/octo-online/robospice/master/gfx/robospice-1.3.0-design.png)
+<img src="https://raw.github.com/octo-online/robospice/master/gfx/robospice-1.3.0-design.png" alt="Overview of RoboSpice'sdesign" width="200px"/>
+
 
 # Module RoboSpice Cache
 
