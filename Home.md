@@ -16,10 +16,11 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design_of_RoboSpice)
 * [Contribute to RoboSpice](https://github.com/octo-online/robospice/wiki/Contribute-to-RoboSpice)
 
-Project links : 
-
+### Project links
 * [Continuous Integration](https://robospice.ci.cloudbees.com/job/Build%20RoboSpice/)
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
+
+### Samples apps
 * [RoboSpice Motivations app on Google Play Store](http://goo.gl/pzqH4) will explain you why RoboSpice is better than AsyncTasks and Loaders for executing network requests on Android.
 * [RoboSpice Fractal Explorer](https://play.google.com/store/apps/details?id=com.octo.android.robospice.sample.offline&feature=search_result#?t=W251bGwsMSwyLDEsImNvbS5vY3RvLmFuZHJvaWQucm9ib3NwaWNlLnNhbXBsZS5vZmZsaW5lIl0.) will give you an example of usage of RoboSpice to execute non-network related long running background tasks.
 
