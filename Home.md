@@ -2,13 +2,15 @@ Welcome to RoboSpice Wiki !
 
 Here, you'll find everything you *always* wanted to know about RoboSpice :
 
-*  [Understand the basics of RoboSpice in 30 seconds](https://github.com/octo-online/robospice/wiki/Understand-the-basics-of-RoboSpice-in-30-seconds)
-*  [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
+* [Understand the basics of RoboSpice in 30 seconds](https://github.com/octo-online/robospice/wiki/Understand-the-basics-of-RoboSpice-in-30-seconds)
+* [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
+* [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
+* [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
+
 * [Testing a RoboSpice request](https://github.com/octo-online/robospice/wiki/Testing-a-RoboSpice-request)
 * [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
-* [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
+
 * [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design_of_RoboSpice)
-* [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 * [Contribute to RoboSpice](https://github.com/octo-online/robospice/wiki/Contribute-to-RoboSpice)
 
 Project links : 
