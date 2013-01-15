@@ -17,9 +17,11 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 ### For Contributors 
 * [Design of RoboSpice](https://github.com/octo-online/robospice/wiki/Design-of-RoboSpice)
 * [Contribute to RoboSpice](https://github.com/octo-online/robospice/wiki/Contribute-to-RoboSpice)
+* [Common tasks for contributors](https://github.com/octo-online/robospice/wiki/Common-tasks)
 
 ### Project links
-* [Continuous Integration](https://robospice.ci.cloudbees.com/job/Build%20RoboSpice/)
+* [Maven site](http://octo-online.github.com/robospice/site/1.3.2-SNAPSHOT/index.html)
+* [Continuous Integration on Cloudbees](https://robospice.ci.cloudbees.com/job/Build%20RoboSpice/)
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
 
 ### Samples apps
