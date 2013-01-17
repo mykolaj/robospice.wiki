@@ -8,5 +8,7 @@ mvn clean site
 # deploy the site on github's pages, all links should work there.
 mvn site-deploy
 ```
-Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
-Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
+
+As a result : 
+* Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
+* Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
