@@ -7,3 +7,4 @@ The RoboSpice Spring Android module provides support for :
 
 A sample for this module is available in [RoboSpice samples repository on GitHub](https://github.com/octo-online/RoboSpice-samples).
 
+Basically, a _SpringAndroidSpiceService_ will have the ability to provide every _SpringAndroidSpiceRequest_ with a Spring Android Rest Template to ease creating REST requests and transforming them into POJOs.
