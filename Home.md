@@ -26,7 +26,8 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Common tasks for contributors](https://github.com/octo-online/robospice/wiki/Common-tasks)
 
 ### Project links
-* [Maven site](http://octo-online.github.com/robospice/site/1.3.2-SNAPSHOT/index.html)
+* [Maven site](http://octo-online.github.com/robospice/site/latest/index.html)
+* [Javadocs](http://octo-online.github.com/robospice/site/latest/apidocs/index.html)
 * [Continuous Integration on Cloudbees](https://robospice.ci.cloudbees.com/job/Build%20RoboSpice/)
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
 
