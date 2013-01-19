@@ -16,7 +16,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
     * [Retrofit module](https://github.com/octo-online/robospice/wiki/Retrofit-module) (soon to be released)
 * [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 
-### For Advanced Developpers 
+### For Advanced Developers 
 * [Testing a RoboSpice request](https://github.com/octo-online/robospice/wiki/Testing-a-RoboSpice-request)
 * [Proguard configuration for RoboSpice projects](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects)
 
