@@ -2,7 +2,7 @@ Welcome to RoboSpice Wiki !
 
 Here, you'll find everything you *always* wanted to know about RoboSpice :
 
-### For Developpers 
+### For Developers 
 * [Understand the basics of RoboSpice in 30 seconds](https://github.com/octo-online/robospice/wiki/Understand-the-basics-of-RoboSpice-in-30-seconds)
 * [RoboSpice Starter Guide](https://github.com/octo-online/robospice/wiki/Starter-Guide)
      * [Setup for Maven users](https://github.com/octo-online/robospice/wiki/Setup-for-Maven-users)
