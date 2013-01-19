@@ -13,7 +13,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
     * [Google Http Java Client module](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module)
     * [ORMLite module](https://github.com/octo-online/robospice/wiki/ORMLite-module)
     * [UI SpiceList module](https://github.com/octo-online/robospice/wiki/UI-SpiceList-module)
-    * Retrofit module (soon to be released)
+    * [Retrofit module](https://github.com/octo-online/robospice/wiki/Retrofit-module) (soon to be released)
 * [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 
 ### For Advanced Developpers 
