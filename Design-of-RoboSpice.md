@@ -134,27 +134,26 @@ We consider extensions as extensions, and they are not the core of RoboSpice. Th
 
 This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/Spring-Android-module).
 
+This module is composed of :
+* classes that extend _SpiceRequest_ and _SpiceService_, helpers to create Spring Android queries.
+* classes dedicated to persistence of Spring Android data formats.
+
 ## Google Http Java Client module
 
-Same as the Spring Android module but using Google Http Java Client for Android. We believe this module to be faster and more light-weight than Spring Android.
+This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module).
 
-It supports : 
-* data formats : JSON/XML/Protobuf via Gson/Jackson 1 & 2
-* caching the results of _SpiceRequest_ in this formats
-* pre-setup _SpiceService_ subclasses
+This module is composed of :
+* classes that extend _SpiceRequest_ and _SpiceService_, helpers to create Google Http Java Client queries.
+* classes dedicated to persistence of Google Http Java Client data formats.
 
-Basically, a _GoogleHttpClientSpiceService_ will have the ability to provide every _GoogleHttpClientSpiceRequest_ with a Spring Android HttpRequestFactory to ease creating REST requests and transforming them into POJOs.
 
 ## Retrofit module
 
-Same as the Spring Android module but using Retrofit. We believe this module to be easier to use than SpringAndroid and, anyhow interesting from a design point of view.
+This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/Retrofit-module).
 
-It supports : 
-* data formats : JSON via Gson
-* caching the results of _SpiceRequest_ in this formats
-* pre-setup _SpiceService_ subclasses
-
-Basically, a _RetrofitSpiceService_ will have the ability to provide every _RetrofitSpiceRequest_ with a Retrofit RESTAdapter to ease creating REST requests and transforming them into POJOs.
+This module is composed of :
+* classes that extend _SpiceRequest_ and _SpiceService_, helpers to create Retrofit queries.
+* classes dedicated to persistence of Retrofit data formats.
 
 ## ORMLite module
 
