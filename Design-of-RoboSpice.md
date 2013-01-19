@@ -105,9 +105,9 @@ A _SpiceService_ is an Android Service that can process any _SpiceRequest_ insta
 It is responsible for :
 * queueing requests 
 * processing them (using multi-threading). This involves
-** checking if the result of _SpiceRequest_ is stored by its _CacheManager_
-** calling the _loadFromNetwork_ of the _SpiceRequest_
-** saving the result of _SpiceRequest_ via its _CacheManager_
+     * checking if the result of _SpiceRequest_ is stored by its _CacheManager_  
+     * calling the _loadFromNetwork_ of the _SpiceRequest_
+     * saving the result of _SpiceRequest_ via its _CacheManager_
 * notifying every _RequestListener_ associated to the _SpiceRequest_
 
 Extensions provide all setup _SpiceService_ subclass that can be used out of-the-box to ease specific network data formats and cache them using these formats. 
