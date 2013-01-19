@@ -12,3 +12,11 @@ mvn site-deploy
 As a result : 
 * Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
 * Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
+
+# Deploying SNAPSHOTS artefacts to Sonatype's nexus
+
+```bash
+mvn clean deploy
+```
+
+As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's nexus](https://oss.sonatype.org/content/repositories/snapshots/com/octo/android/robospice/) for current snapshot version.
