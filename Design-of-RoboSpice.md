@@ -132,14 +132,7 @@ We consider extensions as extensions, and they are not the core of RoboSpice. Th
 
 ## Spring Android module
 
-Spring Android is a library that makes it easy to perform REST requests and get communicate with web services using POJOs. 
-
-This module provides support for : 
-* all supported network data format of Spring Android : JSON (via Gson/Jackson) and XML
-* caching the results of _SpiceRequest_ in this formats
-* pre-setup _SpiceService_ subclasses
-
-Basically, a _SpringAndroidSpiceService_ will have the ability to provide every _SpringAndroidSpiceRequest_ with a Spring Android Rest Template to ease creating REST requests and transforming them into POJOs.
+This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/Spring-Android-module).
 
 ## Google Http Java Client module
 
