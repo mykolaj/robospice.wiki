@@ -23,11 +23,11 @@ From a software design point of view, the RoboSpice Cache module implements the 
 * The _CacheManager_ holds an ordered list of _ObjectPersister_ instances.
 * Every _ObjectPersister_ instance knows the POJO class it can save and it will be responsible for saving / loading it.
 * When the CacheManager is asked to load/save some POJO, it will be passed 2 parameters : 
-** a CacheKey
-** a POJO Class
+    * a CacheKey
+    * a POJO Class
 * With that information, the CacheManager will ask all ObjectPersisters whether they can handle the required class.
-** If so, the ObjectPersister will load/save it.
-** If no ObjectPersister inside the CacheManager can persist that Class, it will be logged.
+    * If so, the ObjectPersister will load/save it.
+    * If no ObjectPersister inside the CacheManager can persist that Class, it will be logged.
 
 ## _ObjectPersisterFactory_
 
