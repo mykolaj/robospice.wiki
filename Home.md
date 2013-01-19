@@ -8,6 +8,12 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
      * [Setup for Maven users](https://github.com/octo-online/robospice/wiki/Setup-for-Maven-users)
      * [Setup for Non Maven users](https://github.com/octo-online/robospice/wiki/Setup-for-Non-Maven-users)
 * _Old Link, to be removed with 1.4.0_ : [Using RoboSpice without Maven](https://github.com/octo-online/robospice/wiki/Using-RoboSpice-without-Maven)
+* RoboSpice extensions : 
+    * Spring Android module
+    * Google Http Java Client module
+    * ORMLite module
+    * UI SpiceList module
+    * Retrofit module (soon to be released)
 * [Advanced RoboSpice usages & FAQ](https://github.com/octo-online/robospice/wiki/Advanced-RoboSpice-Usages-and-FAQ)
 
 ### For Advanced Developpers 
