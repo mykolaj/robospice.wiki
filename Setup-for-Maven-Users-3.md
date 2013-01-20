@@ -1,5 +1,11 @@
 #Setup for Maven users
 
+Browse [our maven samples](https://github.com/octo-online/RoboSpice-samples) to find out how to use RoboSpice and its extension modules.
+
+Latest version of RoboSpice and extension modules can be found on [maven central](http://search.maven.org/#search%7Cga%7C1%7Crobospice).
+
+You will find additional setup details below.
+
 ##Using RoboSpice core only 
 
 ```xml
@@ -13,8 +19,6 @@
 	<version>${robospice.version}</version>
 </dependency>
 ```
-Latest version of RoboSpice can be found on [maven central](http://search.maven.org/#search%7Cga%7C1%7Crobospice).
-
 
 ## Spring Android module
  
@@ -62,7 +66,7 @@ The RoboSpice Spring Android module uses [3 optional dependencies](https://githu
 <dependency>
    <groupId>org.simpleframework</groupId>
    <artifactId>simple-xml</artifactId>
-   <version>${simplexmlserializer.version}</version>
+   <version>${spring-android.simplexmlserializer.version}</version>
    <exclusions>
       <exclusion>
          <groupId>xpp3</groupId>
@@ -98,7 +102,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 <dependency>
     <groupId>com.google.http-client</groupId>
     <artifactId>google-http-client-jackson</artifactId>
-    <version>${google.http.client.version}</version>
+    <version>${google-http-client.jackson1.version}</version>
     <exclusions>
         <exclusion>
             <groupId>xpp3</groupId>
@@ -118,7 +122,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 <dependency>
     <groupId>com.google.http-client</groupId>
     <artifactId>google-http-client-jackson2</artifactId>
-    <version>${google.http.client.version}</version>
+    <version>${google-http-client.jackson2.version}</version>
     <exclusions>
         <exclusion>
             <groupId>xpp3</groupId>
@@ -138,7 +142,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 <dependency>
     <groupId>com.google.http-client</groupId>
     <artifactId>google-http-client-gson</artifactId>
-    <version>${google.http.client.version}</version>
+    <version>${google-http-client.gson.version}</version>
     <exclusions>
         <exclusion>
             <groupId>xpp3</groupId>
@@ -152,20 +156,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 </dependency>
 ```
 
-## ORMLite module
+##What's next ?
 
-```
-<dependency>
-	<groupId>com.j256.ormlite</groupId>
-	<artifactId>ormlite-core</artifactId>
-</dependency>
-<dependency>
-	<groupId>com.j256.ormlite</groupId>
-	<artifactId>ormlite-android</artifactId>
-</dependency>	
-```
-
-##What's next?
-Browse [our samples](https://github.com/octo-online/RoboSpice-samples) to find out how to use RoboSpice.
 
 If you need any help setting up or using RoboSpice you can reach us on [Google Groups](https://groups.google.com/forum/#!forum/robospice)
