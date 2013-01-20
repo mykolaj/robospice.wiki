@@ -156,15 +156,16 @@ This module is composed of :
 * classes dedicated to persistence of Retrofit data formats.
 
 ## ORMLite module
+This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/ORMLite-module).
 
-This module provides caching of POJOs inside a database using ORMLite.
-It only supports caching, no networking.
+This module is composed of :
+* classes dedicated to persistence of POJOs inside a database using ORMLite.
 
 ## UI Spice List module
+This extension has [it own wiki page](https://github.com/octo-online/robospice/wiki/UI-SpiceList-module).
 
-This module allows to create Android ListViews that contain images loaded from the network. It may seem easy but actually providing a good, robust, smooth and memory efficient solution to this problem is far from trivial. 
-
-This module hides much of that complexity and let you focus on UI and defining domain POJOs.
+This module is composed of :
+* classes dedicated to display Android ListViews containing images loaded from the network.
 
 # Samples
 
@@ -190,11 +191,11 @@ All modules are composed of :
 * a child artefact for the module himself (a jar)
 * a child artefact for testing the module
 
-All parent artefact have a common parent artefact that manages dependencies and plugins commons to modules.
+All parent artefacts have a common parent artefact that manages dependencies and plugins commons to modules.
 
 Naming convention of the modules and artefact is strict since 1.4.0 and will not evolve for 1.X further releases. For historic reasons, the RoboSpice Core maven artefact is not called robospice-core but robospice.
 
-Core and extensions modules can be built separately, with or without tests and altogether.
+Core and extensions modules can be built separately, with or without tests, and altogether.
 
 Samples, on the other hands, don't constitute a whole but are strictly autonomous projects and maven artefacts (that should never get deployed to global maven repositories). Samples have been designed to demonstrate both RoboSpice programmatic usage and dependency management using both maven and ant.
 
