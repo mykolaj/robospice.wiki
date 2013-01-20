@@ -2,7 +2,7 @@
 
 ##RoboSpice version declaration
 
-First of all, in order to simplify libraty evolution we advice you to declare the `robospice.version` as a property in your `pom.xml`:
+First of all, in order to simplify library evolution we advice you to declare the `robospice.version` as a property in your `pom.xml`:
 
 ```xml
 <properties>
