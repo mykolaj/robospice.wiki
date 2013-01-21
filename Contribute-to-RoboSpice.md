@@ -9,6 +9,13 @@ RoboSpice uses submodules (for samples for instance), so you need to checkout th
 git clone --recursive https://github.com/octo-online/robospice
 ```
 
+How to build RoboSpice ?
+============================
+
+* Install Android SDK and set the `ANDROID_HOME` environment variable to the Android SDK path.
+* `mvn clean install`for building the library and running all tests (you need also an emulator/phisical device)
+* `mvn clean install -DskipTests=true`for building without running tests.
+
 How to contribute to RoboSpice ?
 ================================
 
