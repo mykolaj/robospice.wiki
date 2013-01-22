@@ -6,6 +6,7 @@ Latest version of RoboSpice and extension modules can be found on [maven central
 
 You will find additional setup details below.
 
+**Summary**
 * [RoboSpice core](#robospice-core)
 * [Spring Android module](#spring-android-module)
 * [RoboSpice Google Http Java Client module](#ghttpclient)
