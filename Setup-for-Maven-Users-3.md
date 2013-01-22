@@ -156,6 +156,20 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 </dependency>
 ```
 
+##ORMLite module
+
+Check out the [ORMLite module wiki page](https://github.com/octo-online/robospice/wiki/ORMLite-module) for details about this module.
+
+To use it under maven add this dependency to your `pom.xml` file:
+
+```xml
+<dependency>
+	<groupId>com.octo.android.robospice</groupId>
+	<artifactId>robospice-ormlite</artifactId>
+	<version>${robospice-ormlite.version}</version>
+</dependency>
+```
+
 ##What's next ?
 
 
