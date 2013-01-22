@@ -170,6 +170,20 @@ To use it under maven add this dependency to your `pom.xml` file:
 </dependency>
 ```
 
+##Retrofit module
+
+Check out the [Retrofit module wiki page](https://github.com/octo-online/robospice/wiki/Retrofit-module) for details about this module.
+
+To use it under maven add this dependency to your `pom.xml` file:
+
+```xml
+<dependency>
+	<groupId>com.octo.android.robospice</groupId>
+	<artifactId>robospice-retrofit</artifactId>
+	<version>${robospice-retrofit.version}</version>
+</dependency>
+```
+
 ##What's next ?
 
 
