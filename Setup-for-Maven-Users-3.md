@@ -12,6 +12,7 @@ You will find additional setup details below.
 * [RoboSpice Google Http Java Client module](#ghttpclient)
 * [ORMLite module](#ormlite)
 * [Retrofit module](#retrofit)
+* [UI SpiceList module](#ui-spicelist)
 
 ##<a id="robospice-core"></a>RoboSpice core
 
@@ -188,6 +189,20 @@ To use it under maven add this dependency to your `pom.xml` file:
 	<groupId>com.octo.android.robospice</groupId>
 	<artifactId>robospice-retrofit</artifactId>
 	<version>${robospice-retrofit.version}</version>
+</dependency>
+```
+
+##<a id="ui-spicelist"></a>UI SpiceList module
+
+Check out the [UI SpiceList module wiki page](https://github.com/octo-online/robospice/wiki/UI-SpiceList-module) for details about this module.
+
+To use it under maven add this dependency to your `pom.xml` file:
+
+```xml
+<dependency>
+	<groupId>com.octo.android.robospice</groupId>
+	<artifactId>robospice-ui-spicelist</artifactId>
+	<version>${robospice-ui-spicelist.version}</version>
 </dependency>
 ```
 
