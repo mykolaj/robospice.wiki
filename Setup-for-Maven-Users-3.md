@@ -6,7 +6,13 @@ Latest version of RoboSpice and extension modules can be found on [maven central
 
 You will find additional setup details below.
 
-##Using RoboSpice core only 
+* [RoboSpice core](#robospice-core)
+* [Spring Android module](#spring-android-module)
+* [RoboSpice Google Http Java Client module](#ghttpclient)
+* [ORMLite module](#ormlite)
+* [Retrofit module](#retrofit)
+
+##<a id="robospice-core"></a>RoboSpice core
 
 ```xml
 <properties>
@@ -20,7 +26,7 @@ You will find additional setup details below.
 </dependency>
 ```
 
-## Spring Android module
+##<a id="spring-android-module"></a>Spring Android module
  
  The [Spring Android module wiki page](https://github.com/octo-online/robospice/wiki/Spring-Android-module) details the goal of this module.
 
@@ -80,7 +86,7 @@ The RoboSpice Spring Android module uses [3 optional dependencies](https://githu
 </dependency>
 ```
 
-##RoboSpice Google Http Java Client module
+##<a id="ghttpclient"></a>RoboSpice Google Http Java Client module
 
  The [Google Http Java Client module wiki page](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module) details the goal of this module.
 
@@ -156,7 +162,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 </dependency>
 ```
 
-##ORMLite module
+##<a id="ormlite"></a>ORMLite module
 
 Check out the [ORMLite module wiki page](https://github.com/octo-online/robospice/wiki/ORMLite-module) for details about this module.
 
@@ -170,7 +176,7 @@ To use it under maven add this dependency to your `pom.xml` file:
 </dependency>
 ```
 
-##Retrofit module
+##<a id="retrofit"></a>Retrofit module
 
 Check out the [Retrofit module wiki page](https://github.com/octo-online/robospice/wiki/Retrofit-module) for details about this module.
 
