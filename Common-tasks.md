@@ -2,6 +2,8 @@ This document explains common tasks for contributors.
 
 # Creating Javadocs and exporting it to GitHub's page
 
+**Note**: JAVA_HOME must point to a jdk 7 home, not 6.
+
 ```bash
 # generate local site (warning for maven multi-module projects, local site links are broken)
 mvn clean site
