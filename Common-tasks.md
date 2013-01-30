@@ -22,3 +22,12 @@ mvn clean deploy
 ```
 
 As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's nexus](https://oss.sonatype.org/content/repositories/snapshots/com/octo/android/robospice/) for current snapshot version.
+
+# Deploying SNAPSHOTS artefacts to repo branch on GitHub for ant users
+
+```bash
+mvn clean install
+mvn deploy -P repository
+```
+
+As a result, you can browse [the SNAPSHOTS repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current snapshot version.
