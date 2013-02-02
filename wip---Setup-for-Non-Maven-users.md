@@ -15,7 +15,7 @@ In order to use the core module download there jars:
 
 ##<a id="spring-android-module"></a>Spring Android module
 
-In order to use RoboSpice Spring Android module you need the core module and there jars:
+In order to use RoboSpice Spring Android module you need the jars of the core module and these jars:
 
 * [spring-android-core-1.0.1.RELEASE.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/spring-android-core-1.0.1.RELEASE.jar?raw=true)
 * [spring-android-rest-template-1.0.1.RELEASE.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/spring-android-rest-template-1.0.1.RELEASE.jar?raw=true)
