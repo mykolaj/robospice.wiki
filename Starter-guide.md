@@ -97,6 +97,16 @@ In your activity, or a base class if you use one (preferred), add the following 
     }
 ```
 
+In the example above, you can see that the third argument passed to the _execute()_ method is the constant
+**DurationInMillis.NEVER**.  You use this parameter to specify when data will be taken from the cache
+without invoking retrieval of new data from the network.  If you pass a long value, then it represents the
+maximum age in milliseconds of cached data the client will accept.  The constant **NEVER** used in the above
+example indicates that the client never wants cached data, regardless of how recent it is.
+There is also a
+constant named **ALWAYS** that means "always retrieve cached data regardless of how old it is."
+There are also constants that represent specific time durations, such as **ONE_HOUR** and
+**ONE_WEEK**.  See the javadocs for the _DurationInMillis_ interface for the specifics.
+
 ### Create a request and a listener
 
 You will repeat this step for each different kind of request. Those steps are easy and intuitive :
