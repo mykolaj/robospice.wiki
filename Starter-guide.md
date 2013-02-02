@@ -102,8 +102,7 @@ In the example above, you can see that the third argument passed to the _execute
 without invoking retrieval of new data from the network.  If you pass a long value, then it represents the
 maximum age in milliseconds of cached data the client will accept.  The constant **NEVER** used in the above
 example indicates that the client never wants cached data, regardless of how recent it is.
-There is also a
-constant named **ALWAYS** that means "always retrieve cached data regardless of how old it is."
+There is also a constant named **ALWAYS** which means that the data in cache will always be considered expired. Thus, the SpiceRequest will always perform a network call.
 There are also constants that represent specific time durations, such as **ONE_HOUR** and
 **ONE_WEEK**.  See the javadocs for the _DurationInMillis_ interface for the specifics.
 
