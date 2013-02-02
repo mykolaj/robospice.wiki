@@ -23,18 +23,11 @@ In order to use RoboSpice Spring Android module you need the core module and the
 
 The RoboSpice Spring Android module uses 3 optional dependencies for persistence :
 
-* using Jackson
+* using Jackson [jackson-core-asl-1.9.11.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/jackson-core-asl-1.9.11.jar?raw=true) and [jackson-mapper-asl-1.9.11.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/jackson-mapper-asl-1.9.11.jar?raw=true)
 
- * [jackson-core-asl-1.9.11.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/jackson-core-asl-1.9.11.jar?raw=true)
- * [jackson-mapper-asl-1.9.11.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/jackson-mapper-asl-1.9.11.jar?raw=true)
+* using gson: [gson-2.2.2.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/gson-2.2.2.jar?raw=true)
 
-* using gson
-
- * [gson-2.2.2.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/gson-2.2.2.jar?raw=true)
-
-* using gson
-
- * [simple-xml-2.6.9.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/simple-xml-2.6.9.jar?raw=true)
+* using XML Serializer:  [simple-xml-2.6.9.jar](https://github.com/octo-online/robospice/blob/repository/dependencies/1.3.2-SNAPSHOT/robospice-spring-android/simple-xml-2.6.9.jar?raw=true)
 
 ##<a id="ghttpclient"></a>RoboSpice Google Http Java Client module
 
