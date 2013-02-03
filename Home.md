@@ -30,7 +30,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Maven site](http://octo-online.github.com/robospice/site/latest/index.html)
 * [Javadocs](http://octo-online.github.com/robospice/site/latest/apidocs/index.html)
 * [Continuous Integration on Cloudbees](https://robospice.ci.cloudbees.com/job/Build%20RoboSpice/)
-* [Quality analysis](http://nemo.sonarsource.org/dashboard/index/504442)
+* [Quality analysis on Sonar's Nemo instance](http://nemo.sonarsource.org/dashboard/index/504442)
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
 
 
