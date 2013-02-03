@@ -19,7 +19,7 @@ To use RoboSpice in your application, there are 4 steps :
 
 The snippets below have been extracted from [the Json Tweeter example of Robospice Motivations app](https://github.com/octo-online/robospice/tree/master/robospice-motivations/src/com/octo/android/robospice/motivations/robospice/tweeter/json).
 
-### Creating a RoboSpice Service
+### Create a RoboSpice Service
 
 This part is the most difficult, but you only have to do it once to enable all requests to be processed.
 You will define a subclass of RoboSpice Service and declare it in the AndroidManifest.xml file.
