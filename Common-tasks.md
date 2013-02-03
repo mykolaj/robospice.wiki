@@ -1,14 +1,11 @@
 This document explains common tasks for contributors.
 
-# Creating Javadocs and exporting it to GitHub's page
+# Creating Maven site and Javadocs and exporting them to GitHub's pages
 
 **Note**: JAVA_HOME must point to a jdk 7 home, not 6.
 
 ```bash
-# generate local site (warning for maven multi-module projects, local site links are broken)
-mvn clean site
-# deploy the site on github's pages, all links should work there.
-mvn site-deploy
+mvn clean site-deploy
 ```
 
 As a result : 
