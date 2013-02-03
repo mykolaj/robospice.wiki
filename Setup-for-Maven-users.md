@@ -1,9 +1,8 @@
-_Old Content, to be changed for Release 1.4.0_
-TODO
+RoboSpice uses a modular architecture. It offers 2 main modules : 
+* robospice-cache : provides caching ;
+* robospice : the core library ;
 
-RoboSpice uses a modular architecture. It offers 3 main modules : 
-* robospice-cache that provides caching ;
-* robospice the core library ;
+and extensions
 * robospice-spring-android to use Spring Android to perform REST requests.
 
 RoboSpice offers 3 jars for those modules, they are very easy to include in your projects.
