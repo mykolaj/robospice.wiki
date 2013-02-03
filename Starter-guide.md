@@ -13,13 +13,13 @@ Using RoboSpice
 ================
 
 To use RoboSpice in your application, there are 4 steps :
-* 1 has to be performed once for all requests (creating a RoboSpice service) ;
+* 1 has to be performed once for all requests (creating a `SpiceService`) ;
 * 1 has to be done for every Activity class (or only once for your project if you use a common base class for all your activities) ;
 * and 2 steps have to be repeated for each requests (creating a request and a listener).
 
 The snippets below have been extracted from [the Json Tweeter example of Robospice Motivations app](https://github.com/octo-online/robospice/tree/master/robospice-motivations/src/com/octo/android/robospice/motivations/robospice/tweeter/json).
 
-### Create a RoboSpice Service
+### Create a `SpiceService`
 
 This part is the most difficult, but you only have to do it once to enable all requests to be processed.
 You will define a subclass of `SpiceService` and declare it in the `AndroidManifest.xml` file.
@@ -98,13 +98,20 @@ In your activity, or a base class if you use one (preferred), add the following 
 ```
 
 In the example above, you can see that the third argument passed to the _execute()_ method is the constant
-**DurationInMillis.NEVER**.  You use this parameter to specify when data will be taken from the cache
-without invoking retrieval of new data from the network.  If you pass a long value, then it represents the
-maximum age in milliseconds of cached data the client will accept.  The constant **NEVER** used in the above
-example indicates that the client never wants cached data, regardless of how recent it is.
-There is also a constant named **ALWAYS** which means that the data in cache will always be considered expired. Thus, the SpiceRequest will always perform a network call.
-There are also constants that represent specific time durations, such as **ONE_HOUR** and
-**ONE_WEEK**.  See the javadocs for the _DurationInMillis_ interface for the specifics.
+`DurationInMillis.NEVER`.  You use this parameter to specify when data will be taken from the cache
+without invoking retrieval of new data from the network.  
+
+If you pass a long value, then it represents the
+maximum age in milliseconds of cached data that a `SpiceManager` will accept.  
+
+The constant `DurationInMillis.NEVER` used in the above
+example indicates that the client never considers a data in cache as expired, regardless of how recent it is.
+Data in cache will always be returned.
+
+There is also a constant named `DurationInMillis.ALWAYS` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call.
+
+There are also constants that represent specific time durations, such as `DurationInMillis.ONE_HOUR` and
+`DurationInMillis.ONE_WEEK`.  See the javadocs for the `DurationInMillis` interface for the specifics.
 
 ### Create a request and a listener
 
@@ -124,7 +131,7 @@ public class TweetJsonRequest extends RestContentRequest< ListTweets > {
 }
 ```
 
-As an inner class of your activity, add a request listener that will update your UI.
+As an inner class of your activity, add a `RequestlListener` that will update your UI.
 Don't worry about memory leaks, RoboSpice manages your activity life cycle.
 
 ```java
