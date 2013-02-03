@@ -22,7 +22,7 @@ The snippets below have been extracted from [the Json Tweeter example of Robospi
 ### Create a RoboSpice Service
 
 This part is the most difficult, but you only have to do it once to enable all requests to be processed.
-You will define a subclass of RoboSpice Service and declare it in the AndroidManifest.xml file.
+You will define a subclass of `SpiceService` and declare it in the `AndroidManifest.xml` file.
 
 ```java
 public class TweeterJsonSpiceService extends SpringAndroidContentService {
