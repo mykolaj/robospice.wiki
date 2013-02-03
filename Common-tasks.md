@@ -31,4 +31,6 @@ mvn clean deploy -P repository
 
 As a result, you can browse [the SNAPSHOTS repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current snapshot version.
 
+# Deploying RELEASE artefacts to repo branch on GitHub for ant users
+
 During release, the repository maven profile is activated, artefacts are deployed automatically.
