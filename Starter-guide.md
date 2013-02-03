@@ -97,21 +97,21 @@ In your activity, or a base class if you use one (preferred), add the following 
     }
 ```
 
-In the example above, you can see that the third argument passed to the _execute()_ method is the constant
+In the example above, you can see that the third argument passed to the `execute()` method is the constant
 `DurationInMillis.NEVER`.  You use this parameter to specify when data will be taken from the cache
 without invoking retrieval of new data from the network.  
 
 If you pass a long value, then it represents the
 maximum age in milliseconds of cached data that a `SpiceManager` will accept.  
 
-The constant `DurationInMillis.NEVER` used in the above
+The constant `DurationInMillis.ALWAYS` used in the above
 example indicates that the client never considers a data in cache as expired, regardless of how recent it is.
-Data in cache will always be returned.
+Data in cache will always be returned, a network call will only be made once.
 
-There is also a constant named `DurationInMillis.ALWAYS` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call.
+There is also a constant named `DurationInMillis.NEVER` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call, and you will never get the data in cache.
 
 There are also constants that represent specific time durations, such as `DurationInMillis.ONE_HOUR` and
-`DurationInMillis.ONE_WEEK`.  See the javadocs for the `DurationInMillis` interface for the specifics.
+`DurationInMillis.ONE_WEEK` provided as helpers to write durations in milliseconds.
 
 ### Create a request and a listener
 
