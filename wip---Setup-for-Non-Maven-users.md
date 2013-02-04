@@ -74,5 +74,6 @@ In order to use this module you need the jars of the core module and this jar:
 
 ##What's next ?
 
+Take a look at ["Proguard configuration for RoboSpice projects" wiki page](https://github.com/octo-online/robospice/wiki/Proguard-configuration-for-RoboSpice-projects) to learn how to shrink your application file size.
 
 If you need any help setting up or using RoboSpice you can reach us on [Google Groups](https://groups.google.com/forum/#!forum/robospice)
