@@ -1,5 +1,21 @@
 This document explains common tasks for contributors.
 
+# Releasing RoboSpice to Sonatype / Maven Central 
+
+```bash
+#prepare the release
+mvn release:prepare
+#perform the release
+mvn release:perform
+```
+
+If something goes bad with the site during release perform, skip the site phase with 
+
+```bash
+#perform the release
+mvn release:perform -Dgoals=deploy
+```
+
 # Creating Maven site and Javadocs and exporting them to GitHub's pages
 
 **Note**: JAVA_HOME must point to a jdk 7 home, not 6.
@@ -32,3 +48,4 @@ As a result, you can browse [the repository branch on GitHub](https://github.com
 
 During release, the repository maven profile is activated, artefacts are deployed automatically on 
 [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository).
+
