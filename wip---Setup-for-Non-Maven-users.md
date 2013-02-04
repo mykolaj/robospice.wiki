@@ -2,6 +2,8 @@ RoboSpice is a mavenized project. It means it uses maven and is easier to use wi
 
 However, we acknowledge that Maven's learning curve is stiff and Maven is not a standard on the Android platform. To make it easier for non-Maven developers to use RoboSpice, we provide its jars and all of its dependencies. You can find them in the [repository branch](https://github.com/octo-online/robospice/tree/repository).
 
+**Replace the X.X.X with the latest version available on our repository**
+
 ##<a id="robospice-core"></a>RoboSpice core
 
 In order to use the core module download there jars:
@@ -32,9 +34,40 @@ The RoboSpice Spring Android module uses 3 optional dependencies for persistence
 
 The [Google Http Java Client module wiki page](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module) details the goal of this module.
 
+In order to use RoboSpice Google Http Java Client module you need the jars of the core module and these jars:
+
+* _robospice-google-http-client-X.X.X.jar_
+* _google-http-client-android-X.X.X.jar_
+* _jsr305-X.X.X.jar_
+* _guava-jdk5-X.X.X.jar_
+
+The RoboSpice Google Http Java Client module uses 3 optional dependencies for persistence :
+
+* using using gson: _google-http-client-gson-X.X.X.jar_ and _gson-X.X.X.jar_
+
 ##<a id="ormlite"></a>ORMLite module
 
+The [Google Http Java Client module wiki page](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module) details the goal of this module.
+
+To use this module you will need the following jars:
+
+* _robospice-ormlite-X.X.X.jar_
+* _ormlite-core-X.X.X.jar_
+* _ormlite-android-X.X.X.jar_
+
+And you haven't added already:
+
+* _robospice-cache-X.X.X.jar_
+* _commons-io-X.X.X.jar_
+* _commons-lang3-X.X.X.jar_
+
 ##<a id="ui-spicelist"></a>UI SpiceList module
+
+Check out the [UI SpiceList module wiki page](https://github.com/octo-online/robospice/wiki/UI-SpiceList-module) for details about this module.
+
+In order to use this module you need the jars of the core module and this jar:
+
+* _robospice-ui-spicelist-X.X.X.jar_
 
 ##What's next ?
 
