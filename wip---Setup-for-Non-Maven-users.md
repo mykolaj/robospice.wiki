@@ -3,7 +3,7 @@ RoboSpice is a mavenized project. It means it uses maven and is easier to use wi
 However, we acknowledge that Maven's learning curve is stiff and Maven is not a standard on the Android platform. To make it easier for non-Maven developers to use RoboSpice, we provide its jars and all of its dependencies. 
 
 
-**You can find all RoboSpice jar in our [repository branch](https://github.com/octo-online/robospice/tree/repository).**
+**You can find all RoboSpice jars in our [repository branch](https://github.com/octo-online/robospice/tree/repository).**
 
 **Replace the X.X.X with the latest version available on our repository**
 
