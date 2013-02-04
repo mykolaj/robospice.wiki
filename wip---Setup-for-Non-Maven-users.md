@@ -58,7 +58,7 @@ To use this module you will need the following jars:
 * _ormlite-core-X.X.X.jar_
 * _ormlite-android-X.X.X.jar_
 
-And you haven't added already:
+And if you haven't added already:
 
 * _robospice-cache-X.X.X.jar_
 * _commons-io-X.X.X.jar_
