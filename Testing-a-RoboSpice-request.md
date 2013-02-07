@@ -1,6 +1,6 @@
 Testing a RoboSpice request is straightforward : 
 
-You can use Android Testing Framwork, and write an integration test to verify your request provides the expected result : 
+You can use the Android Testing Framework, and write an integration test to verify your request provides the expected result : 
 
 ```java
 import android.test.InstrumentationTestCase;
