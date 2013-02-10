@@ -1,6 +1,6 @@
 RoboSpice is a mavenized project. It means it uses maven and is easier to use with maven. We strongly encourage developers who don't use maven to move towards this technology as it leads to more industrial robustness than ant. If you are looking for Maven instruction take a look at [this page](https://github.com/octo-online/robospice/wiki/Setup-for-Maven-users).
 
-*However, we acknowledge that Maven's learning curve is stiff and Maven is not a standard on the Android platform. To make it easier for non-Maven developers to use RoboSpice, we provide RoboSpice jars and all of RoboSpice dependencies in a branch of RoboSpice repo : *
+*However, we acknowledge that Maven's learning curve is stiff and Maven is not a standard on the Android platform. To make it easier for non-Maven developers to use RoboSpice, we provide RoboSpice jars and all their dependencies.*
 
 
 **You can find all RoboSpice jars in our [repository branch](https://github.com/octo-online/robospice/tree/repository).**
