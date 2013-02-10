@@ -7,6 +7,8 @@ This document is a tutorial to implement RoboSpice using the [Spring Android mod
 * let you control cache expiry ;
 * notify you app, on the UI thread, when result is ready.
 
+Please, note that the snippets in this page are excerpts of [the Spring Android sample of Robospice](https://github.com/octo-online/RoboSpice-samples).
+
 RoboSpice usage 
 ---------------
 
@@ -24,8 +26,6 @@ To use RoboSpice in your application, there are 4 steps :
 * [Spice your activity](#spice-your-activity) : this step has to be repeated for each Activity class (or only once for your project if you use a common base class for all your activities) ;
 * [Create a `SpiceRequest` and a `RequestListener`](#create-a-spicerequest-and-a-listener) : those 2 steps have to be repeated for each request to a web service.
 * Of course, you also need to [Define POJO classes`](#define-pojo-classes) to get a Java representation of the results of the requests.
-
-Please, note that the snippets in this page are excerpts of [the Spring Android sample of Robospice](https://github.com/octo-online/RoboSpice-samples).
 
 ### <a id="use-a-pre-set-service"></a>Use a pre-set `SpiceService`
 
