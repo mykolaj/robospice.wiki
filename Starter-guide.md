@@ -12,36 +12,47 @@ Setting up your project
 Using RoboSpice
 ================
 
+This document is a tutorial to implement RoboSpice using the Spring Android module. It will : 
+* perform a REST request ;
+* convert JSON to POJOs ;
+* cache them on disk ;
+* let you control cache expiry ;
+* notify you app, on the UI thread, when result is ready.
+
 To use RoboSpice in your application, there are 4 steps :
-* 1 has to be performed once for all requests (creating a `SpiceService`) ;
-* 1 has to be done for every Activity class (or only once for your project if you use a common base class for all your activities) ;
-* and 2 steps have to be repeated for each requests (creating a request and a listener).
+* [Use a pre-set `SpiceService`](#use-a-pre-set-service) or [Create a `SpiceService`](#create-a-services) : this step has to be performed once for all requests  ;
+* [Spice your activity](#spice-your-activity) : this step has to be repeated for each Activity class (or only once for your project if you use a common base class for all your activities) ;
+* [Create a `SpiceRequest` and a `RequestListener`](#create-a-spicerequest-and-a-listener) : those 2 steps have to be repeated for each request to a web service.
+* Of course, you also need to [Define POJO classes`](#define-pojo-classes) to get a Java representation of the results of the requests.
 
-The snippets below have been extracted from [the Json Tweeter example of Robospice Motivations app](https://github.com/octo-online/robospice/tree/master/robospice-motivations/src/com/octo/android/robospice/motivations/robospice/tweeter/json).
+Please, note that the snippets in this page are excerpts of [the Spring Android sample of Robospice](https://github.com/octo-online/RoboSpice-samples).
 
-### Create a `SpiceService`
+### <a id="use-a-pre-set-service"></a>Use a pre-set `SpiceService`
+
+Release 1.4.0 of RoboSpice allows to use pre-set `SpiceServices` instead of creating your own `SpiceService`.
+For instance if you want to use Spring Android to both parse the results of your JSON network requests into POJOs, and cache the resulting POJOs using JSON on disk, simply add the following line to your `AndroidManifest.xml` file : 
+
+```xml
+        <service
+            android:name="com.octo.android.robospice.JacksonSpringAndroidSpiceService"
+            android:exported="false" />
+```
+
+You can now jump directly to the section [Spice your activity](#spice-your-activity), or read below if you want to learn how to create a custom `SpiceService`.
+
+### <a id="create-a-services"></a>Create a `SpiceService`
 
 This part is the most difficult, but you only have to do it once to enable all requests to be processed.
 You will define a subclass of `SpiceService` and declare it in the `AndroidManifest.xml` file.
 
 ```java
-public class TweeterJsonSpiceService extends SpringAndroidContentService {
+public class JsonSpiceService extends SpringAndroidSpiceService {
 
     @Override
     public CacheManager createCacheManager( Application application ) {
         CacheManager cacheManager = new CacheManager();
-
-        InFileStringObjectPersister inFileStringObjectPersister = new InFileStringObjectPersister( application );
-        InFileInputStreamObjectPersister inFileInputStreamObjectPersister = new InFileInputStreamObjectPersister( application );
-        JacksonObjectPersisterFactory inJSonFileObjectPersisterFactory = new JacksonObjectPersisterFactory( application );
-
-        inFileStringObjectPersister.setAsyncSaveEnabled( true );
-        inFileInputStreamObjectPersister.setAsyncSaveEnabled( true );
-        inJSonFileObjectPersisterFactory.setAsyncSaveEnabled( true );
-
-        cacheManager.addPersister( inFileStringObjectPersister );
-        cacheManager.addPersister( inFileInputStreamObjectPersister );
-        cacheManager.addPersister( inJSonFileObjectPersisterFactory );
+        JacksonObjectPersisterFactory jacksonObjectPersisterFactory = new JacksonObjectPersisterFactory( application );
+        cacheManager.addPersister( jacksonObjectPersisterFactory );
         return cacheManager;
     }
 
@@ -65,20 +76,21 @@ public class TweeterJsonSpiceService extends SpringAndroidContentService {
     }
 ```
 
-Then add this to your AndroidManifest.xml file :
+Then add this to your `AndroidManifest.xml` file :
+
 ```xml
         <service
-            android:name=".robospice.tweeter.json.TweeterJsonSpiceService"
+            android:name="<your package>.JsonSpiceService"
             android:exported="false" />
 ```
 
-### Spice your activity 
+### <a id="spice-your-activity"></a>Spice your activity 
 
 In your activity, or a base class if you use one (preferred), add the following : 
 
 ```java
     private static final String JSON_CACHE_KEY = "tweets_json";
-    private SpiceManager spiceManager = new SpiceManager( TweeterJsonSpiceService.class );
+    private SpiceManager spiceManager = new SpiceManager( JsonSpiceService.class );
 
     @Override
     protected void onStart() {
@@ -98,11 +110,11 @@ In your activity, or a base class if you use one (preferred), add the following 
 ```
 
 In the example above, you can see that the third argument passed to the `execute()` method is the constant
-`DurationInMillis.NEVER`.  You use this parameter to specify when data will be taken from the cache
+`DurationInMillis.NEVER`.  Use this parameter to specify when data will be taken from the cache
 without invoking retrieval of new data from the network.  
 
 If you pass a long value, then it represents the
-maximum age in milliseconds of cached data that a `SpiceManager` will accept.  
+maximum accepted age in milliseconds of cached data that a `SpiceManager` will accept.  
 
 The constant `DurationInMillis.ALWAYS` used in the above
 example indicates that the client never considers a data in cache as expired, regardless of how recent it is.
@@ -110,15 +122,15 @@ Data in cache will always be returned, a network call will only be made once.
 
 There is also a constant named `DurationInMillis.NEVER` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call, and you will never get the data in cache.
 
-There are also constants that represent specific time durations, such as `DurationInMillis.ONE_HOUR` and
-`DurationInMillis.ONE_WEEK` provided as helpers to write durations in milliseconds.
+There are also constants that represent common time durations, such as `DurationInMillis.ONE_HOUR` and
+`DurationInMillis.ONE_WEEK` provided as helpers to write durations in milliseconds (i.e. `4 * DurationInMillis.ONE_MINUTE`).
 
-### Create a request and a listener
+### <a id="create-a-spicerequest-and-a-listener"></a>Create a `SpiceRequest` and a `RequestListener`
 
 You will repeat this step for each different kind of request. Those steps are easy and intuitive :
 
 ```java
-public class TweetJsonRequest extends RestContentRequest< ListTweets > {
+public class TweetJsonRequest extends SpringAndroidSpiceRequest< ListTweets > {
 
     public TweetJsonRequest() {
         super( ListTweets.class );
@@ -138,7 +150,7 @@ Don't worry about memory leaks, RoboSpice manages your activity life cycle.
 private class TweetRequestListener implements RequestListener< ListTweets > {
 
         @Override
-        public void onRequestFailure( SpiceException arg0 ) {
+        public void onRequestFailure( SpiceException spiceException ) {
           //update your UI
         }
 
@@ -149,7 +161,9 @@ private class TweetRequestListener implements RequestListener< ListTweets > {
     }
 ```
 
-###POJO classes
+Both methods will be executed inside the UI thread, RoboSpice handles this for you.
+
+###<a id="define-pojo-classes"></a>Define POJO classes
 
 In this example, we used the following POJOs to receive a list of Tweets using Json via Jackson : 
 
