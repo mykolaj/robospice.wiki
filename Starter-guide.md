@@ -200,4 +200,4 @@ public class Tweet {
 }
 ```
 
-You're done ! Launch your activity, plug the `refreshTweets()` method to a Button for instance, and enjoy !
+You're done ! Launch your activity, plug the `refreshTweets()` method to a `Button` in your `Activity`, and enjoy !
