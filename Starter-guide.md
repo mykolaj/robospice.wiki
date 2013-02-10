@@ -1,5 +1,12 @@
 You wanna see what RoboSpice looks like in action ? Great ! This is the page you are looking for.
 
+This document is a tutorial to implement RoboSpice using the [Spring Android module](https://github.com/octo-online/robospice/wiki/Spring-Android-module). It will : 
+* perform a REST request to a web service (e.g. Tweeter API);
+* convert JSON results to POJOs ;
+* cache them on disk ;
+* let you control cache expiry ;
+* notify you app, on the UI thread, when result is ready.
+
 RoboSpice usage 
 ---------------
 
@@ -12,15 +19,8 @@ Setting up your project
 Using RoboSpice
 ================
 
-This document is a tutorial to implement RoboSpice using the Spring Android module. It will : 
-* perform a REST request ;
-* convert JSON to POJOs ;
-* cache them on disk ;
-* let you control cache expiry ;
-* notify you app, on the UI thread, when result is ready.
-
 To use RoboSpice in your application, there are 4 steps :
-* [Use a pre-set `SpiceService`](#use-a-pre-set-service) or [Create a `SpiceService`](#create-a-services) : this step has to be performed once for all requests  ;
+* [Use a pre-set `SpiceService`](#use-a-pre-set-service) **or** [Create a `SpiceService`](#create-a-services) : this step has to be performed once for all requests  ;
 * [Spice your activity](#spice-your-activity) : this step has to be repeated for each Activity class (or only once for your project if you use a common base class for all your activities) ;
 * [Create a `SpiceRequest` and a `RequestListener`](#create-a-spicerequest-and-a-listener) : those 2 steps have to be repeated for each request to a web service.
 * Of course, you also need to [Define POJO classes`](#define-pojo-classes) to get a Java representation of the results of the requests.
@@ -130,6 +130,7 @@ There are also constants that represent common time durations, such as `Duration
 You will repeat this step for each different kind of request. Those steps are easy and intuitive :
 
 ```java
+//in its own Java file
 public class TweetJsonRequest extends SpringAndroidSpiceRequest< ListTweets > {
 
     public TweetJsonRequest() {
@@ -143,10 +144,11 @@ public class TweetJsonRequest extends SpringAndroidSpiceRequest< ListTweets > {
 }
 ```
 
-As an inner class of your activity, add a `RequestlListener` that will update your UI.
+As an inner class of your `Activity`, add a `RequestlListener` that will update your UI.
 Don't worry about memory leaks, RoboSpice manages your activity life cycle.
 
 ```java
+//inner class of your spiced Activity
 private class TweetRequestListener implements RequestListener< ListTweets > {
 
         @Override
