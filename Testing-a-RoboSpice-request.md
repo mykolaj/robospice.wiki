@@ -28,3 +28,8 @@ public class SimpleTextRequestTest extends InstrumentationTestCase {
 ```
 
 As you can see, this test is synchronous.
+
+Alternative
+-----------
+
+We also recommand a second approach (used internally in our own testing) : the [google mock web server](http://code.google.com/p/mockwebserver/).
