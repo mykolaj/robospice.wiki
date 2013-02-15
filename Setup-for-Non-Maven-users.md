@@ -43,6 +43,7 @@ In order to use RoboSpice Google Http Java Client module you need the jars of th
 
 * _robospice-google-http-client-x.y.z.jar_
 * _google-http-client-android-x.y.z.jar_
+* _google-http-client-x.y.z.jar_
 * _jsr305-x.y.z.jar_
 * _guava-jdk5-x.y.z.jar_
 
