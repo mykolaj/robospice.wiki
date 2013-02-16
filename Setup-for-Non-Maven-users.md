@@ -55,7 +55,7 @@ The RoboSpice Google Http Java Client module uses 3 optional dependencies for pe
 
 ##<a id="ormlite"></a>ORMLite module
 
-The [Google Http Java Client module wiki page](https://github.com/octo-online/robospice/wiki/Google-Http-Java-Client-module) details the goal of this module.
+The [ORMLite module wiki page](https://github.com/octo-online/robospice/wiki/ORMLite-module) details the goal of this module.
 
 To use this module you will need the following jars:
 
