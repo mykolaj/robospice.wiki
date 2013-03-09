@@ -27,9 +27,11 @@ In order to use RoboSpice Spring Android module you need the jars of the core mo
 * _spring-android-rest-template-x.y.z.jar_
 * _robospice-spring-android-x.y.z.jar_
 
-The RoboSpice Spring Android module uses 3 optional dependencies for persistence :
+The RoboSpice Spring Android module uses 4 optional dependencies for persistence :
 
-* using Jackson _jackson-core-asl-x.y.z.jar_ and _jackson-mapper-asl-x.y.z.jar_
+* using Jackson _jackson-core-asl-x.y.z.jar_ and _jackson-mapper-asl-x.y.z.jar_ (mind to remove jackson2 jars)
+
+* using Jackson2 _jackson-databind-x.y.z.jar_ (mind to remove jackson1 jars)
 
 * using gson: _gson-x.y.z.jar_
 
