@@ -97,7 +97,7 @@ In your activity, or a base class if you use one (preferred), add the following 
 
     //if you use a pre-set service, 
     //use JacksonSpringAndroidSpiceService.class instead of JsonSpiceService.class
-    private SpiceManager spiceManager = new SpiceManager( JsonSpiceService.class );
+    protected SpiceManager spiceManager = new SpiceManager( JsonSpiceService.class );
 
 
     @Override
@@ -111,7 +111,6 @@ In your activity, or a base class if you use one (preferred), add the following 
         spiceManager.shouldStop();
         super.onStop();
     }
-
 
     //------------------------------------------------------------------------
     //---------end of block that can fit in a common base class for all activities
