@@ -90,6 +90,8 @@ In your activity, or a base class if you use one (preferred), add the following 
 
 ```java
     private static final String JSON_CACHE_KEY = "tweets_json";
+    //if you use a pre-set service, 
+    //use JacksonSpringAndroidSpiceService.class instead of JsonSpiceService.class
     private SpiceManager spiceManager = new SpiceManager( JsonSpiceService.class );
 
     @Override
