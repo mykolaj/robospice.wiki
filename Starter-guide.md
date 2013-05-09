@@ -213,3 +213,5 @@ public class Tweet {
 ```
 
 You're done ! Launch your activity, plug the `refreshTweets()` method to a `Button` in your `Activity`, and enjoy !
+
+To know more about the RoboSpice modules, refer to their respective article on the [wiki](https://github.com/octo-online/robospice/wiki).
