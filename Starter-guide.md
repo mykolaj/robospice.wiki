@@ -90,9 +90,15 @@ In your activity, or a base class if you use one (preferred), add the following 
 
 ```java
     private static final String JSON_CACHE_KEY = "tweets_json";
+
+    //------------------------------------------------------------------------
+    //this block can be pushed up into a common base class for all activities
+    //------------------------------------------------------------------------
+
     //if you use a pre-set service, 
     //use JacksonSpringAndroidSpiceService.class instead of JsonSpiceService.class
     private SpiceManager spiceManager = new SpiceManager( JsonSpiceService.class );
+
 
     @Override
     protected void onStart() {
@@ -105,6 +111,11 @@ In your activity, or a base class if you use one (preferred), add the following 
         spiceManager.shouldStop();
         super.onStop();
     }
+
+
+    //------------------------------------------------------------------------
+    //---------end of block that can fit in a common base class for all activities
+    //------------------------------------------------------------------------
 
     public void refreshTweets() {
         spiceManager.execute( new TweetJsonRequest(), JSON_CACHE_KEY, DurationInMillis.NEVER, new TweetRequestListener() );
