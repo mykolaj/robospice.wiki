@@ -38,6 +38,7 @@ As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's
 
 # Deploying SNAPSHOTS artefacts to repo branch on GitHub for ant users
 
+Usually, you want to put release branch on a non-snapshot release tag before executing the following command line : 
 ```bash
 mvn clean deploy -P repository
 ```
