@@ -23,7 +23,7 @@ Using RoboSpice
 
 To use RoboSpice in your application, there are 4 steps :
 * [Use a pre-set `SpiceService`](#use-a-pre-set-service) **or** [Create a `SpiceService`](#create-a-services) : this step has to be performed once for all requests  ;
-* [Spice your activity](#spice-your-activity) : this step has to be repeated for each Activity class (or only once for your project if you use a common base class for all your activities) ;
+* [Spice your activity](#spice-your-activity) (or fragment): this step has to be repeated for each Activity class (or only once for your project if you use a common base class for all your activities) ;
 * [Create a `SpiceRequest` and a `RequestListener`](#create-a-spicerequest-and-a-listener) : those 2 steps have to be repeated for each request to a web service.
 * Of course, you also need to [Define POJO classes`](#define-pojo-classes) to get a Java representation of the results of the requests.
 
@@ -84,7 +84,7 @@ Then add this to your `AndroidManifest.xml` file :
             android:exported="false" />
 ```
 
-### <a id="spice-your-activity"></a>Spice your activity 
+### <a id="spice-your-activity"></a>Spice your activity or fragmen
 
 In your activity, or a base class if you use one (preferred), add the following : 
 
@@ -120,6 +120,8 @@ In your activity, or a base class if you use one (preferred), add the following 
         spiceManager.execute( new TweetJsonRequest(), JSON_CACHE_KEY, DurationInMillis.NEVER, new TweetRequestListener() );
     }
 ```
+
+*Note* : if you want to spice a fragment, a bug in support library r7 (on which depends RS) produces a wrong fragment life cycle. Please refer to [RS issue #96](https://github.com/octo-online/robospice/issues/96) for a proper work around.
 
 In the example above, you can see that the third argument passed to the `execute()` method is the constant
 `DurationInMillis.NEVER`.  Use this parameter to specify when data will be taken from the cache
