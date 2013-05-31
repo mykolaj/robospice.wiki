@@ -23,11 +23,31 @@ public class SimpleTextRequestTest extends InstrumentationTestCase {
 		String stringReturned = loremIpsumTextRequest.loadDataFromNetwork();
 		assertTrue(stringReturned.startsWith("Lorem ipsum"));
 	}
-
 }
 ```
 
-As you can see, this test is synchronous.
+In order to test request that use a special service to inject stuff inside requests, like a RestTemplate for the Spring Android Module, you will need to create a SpiceService in order to get injection to work : 
+```java
+@LargeTest
+public class SpringAndroidRequestTest extends InstrumentationTestCase {
+
+	private SpringAndroidRequest<Cat> springAndroidRequest;
+
+	@Override
+	protected void setUp() throws Exception {
+		super.setUp();
+		springAndroidRequest = new MyRequest<Cat>(...);
+	}
+
+	public void test_loadDataFromNetwork() throws Exception {
+		SpringAndroidSpiceService service = new MyService();
+                springAndroidRequest.setRestTemplate( service.getRestTemplate() );
+		Cat catReturned = springAndroidRequest.loadDataFromNetwork();
+		assertTrue(catReturned.getName().equals("Garfield"));
+	}
+}
+```
+As you can see, these tests are synchronous.
 
 Alternative
 -----------
