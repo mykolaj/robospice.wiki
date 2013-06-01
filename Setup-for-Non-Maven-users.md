@@ -51,8 +51,8 @@ In order to use RoboSpice Google Http Java Client module you need the jars of th
 
 The RoboSpice Google Http Java Client module uses 3 optional dependencies for persistence :
 
-* using jackson 1 : add _google-http-client-jackson-1.x.y.z-beta.jar_ and _jackson-core-asl-1.9.9.jar_
-* using jackson 2 : add _google-http-client-jackson2-x.y.z-beta.jar_ and _jackson-core-2.0.5.jar_
+* using jackson 1 : add _google-http-client-jackson-1.x.y.z-beta.jar_ and _jackson-core-asl-x.y.z.jar_
+* using jackson 2 : add _google-http-client-jackson2-x.y.z-beta.jar_ and _jackson-core-x.y.z.jar_
 * using using gson: : add _google-http-client-gson-x.y.z.jar_ and _gson-x.y.z.jar_
 
 ##<a id="ormlite"></a>ORMLite module
