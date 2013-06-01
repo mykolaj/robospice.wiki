@@ -31,7 +31,7 @@ The RoboSpice Spring Android module uses 4 optional dependencies for persistence
 
 * using Jackson _jackson-core-asl-x.y.z.jar_ and _jackson-mapper-asl-x.y.z.jar_ (mind to remove jackson2 jars)
 
-* using Jackson2 _jackson-databind-x.y.z.jar_ (mind to remove jackson1 jars)
+* using Jackson2 _jackson-databind-x.y.z.jar_, _jackson-annotations_ and _jackson-core_ (mind to remove jackson1 jars)
 
 * using gson: _gson-x.y.z.jar_
 
