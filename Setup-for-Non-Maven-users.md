@@ -29,13 +29,13 @@ In order to use RoboSpice Spring Android module you need the jars of the core mo
 
 The RoboSpice Spring Android module uses 4 optional dependencies for persistence :
 
-* using Jackson _jackson-core-asl-x.y.z.jar_ and _jackson-mapper-asl-x.y.z.jar_ (mind to remove jackson2 jars)
+* using Jackson : add _jackson-core-asl-x.y.z.jar_ and _jackson-mapper-asl-x.y.z.jar_ (mind to remove jackson2 jars)
 
-* using Jackson2 _jackson-databind-x.y.z.jar_, _jackson-annotations_ and _jackson-core_ (mind to remove jackson1 jars)
+* using Jackson2 : add  _jackson-databind-x.y.z.jar_, _jackson-annotations_ and _jackson-core_ (mind to remove jackson1 jars)
 
-* using gson: _gson-x.y.z.jar_
+* using gson : add _gson-x.y.z.jar_
 
-* using XML Serializer: _simple-xml-x.y.z.jar_
+* using XML Serializer : add _simple-xml-x.y.z.jar_
 
 ##<a id="ghttpclient"></a>RoboSpice Google Http Java Client module
 
@@ -51,9 +51,9 @@ In order to use RoboSpice Google Http Java Client module you need the jars of th
 
 The RoboSpice Google Http Java Client module uses 3 optional dependencies for persistence :
 
-* using jackson 1: _google-http-client-jackson-1.x.y.z-beta.jar_ and _jackson-core-asl-1.9.9.jar_
-* using jackson 2: _google-http-client-jackson2-x.y.z-beta.jar_ and _jackson-core-2.0.5.jar_
-* using using gson: _google-http-client-gson-x.y.z.jar_ and _gson-x.y.z.jar_
+* using jackson 1 : add _google-http-client-jackson-1.x.y.z-beta.jar_ and _jackson-core-asl-1.9.9.jar_
+* using jackson 2 : add _google-http-client-jackson2-x.y.z-beta.jar_ and _jackson-core-2.0.5.jar_
+* using using gson: : add _google-http-client-gson-x.y.z.jar_ and _gson-x.y.z.jar_
 
 ##<a id="ormlite"></a>ORMLite module
 
