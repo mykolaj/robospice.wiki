@@ -1,6 +1,6 @@
 This document explains common tasks for contributors.
 
-# Releasing RoboSpice to Sonatype / Maven Central 
+## Releasing RoboSpice to Sonatype / Maven Central 
 
 ```bash
 #prepare the release
@@ -16,7 +16,7 @@ If something goes bad with the site during release perform, skip the site phase 
 mvn release:perform -Dgoals=deploy
 ```
 
-# Creating Maven site and Javadocs and exporting them to GitHub's pages
+## Creating Maven site and Javadocs and exporting them to GitHub's pages
 
 **Note**: JAVA_HOME must point to a jdk 7 home, not 6.
 
@@ -28,7 +28,7 @@ As a result :
 * Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
 * Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
 
-# Deploying SNAPSHOTS artefacts to Sonatype's nexus
+## Deploying SNAPSHOTS artefacts to Sonatype's nexus
 
 ```bash
 mvn clean deploy
@@ -36,7 +36,7 @@ mvn clean deploy
 
 As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's nexus](https://oss.sonatype.org/content/repositories/snapshots/com/octo/android/robospice/) for current snapshot version.
 
-# Deploying SNAPSHOTS artefacts to repo branch on GitHub for ant users
+## Deploying SNAPSHOTS artefacts to repo branch on GitHub for ant users
 
 Usually, you want to put release branch on a non-snapshot release tag before executing the following command line : 
 ```bash
@@ -45,8 +45,7 @@ mvn clean deploy -P repository
 
 As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current snapshot version.
 
-# Deploying RELEASE artefacts to repo branch on GitHub for ant users
+## Deploying RELEASE artefacts to repo branch on GitHub for ant users
 
 During release, the repository maven profile is activated, artefacts are deployed automatically on 
 [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository).
-
