@@ -41,16 +41,11 @@ mvn clean deploy
 
 As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's nexus](https://oss.sonatype.org/content/repositories/snapshots/com/octo/android/robospice/) for current snapshot version.
 
-## Deploying SNAPSHOTS artefacts to repo branch on GitHub for ant users
+## Deploying artefacts to repository branch on GitHub for ant users
 
 Usually, you want to put release branch on a non-snapshot release tag before executing the following command line : 
 ```bash
 mvn clean deploy -P repository
 ```
 
-As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current snapshot version.
-
-## Deploying RELEASE artefacts to repo branch on GitHub for ant users
-
-During release, the repository maven profile is activated, artefacts are deployed automatically on 
-[the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository).
+As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current version.
