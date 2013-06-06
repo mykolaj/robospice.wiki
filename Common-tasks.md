@@ -24,6 +24,11 @@ mvn release:perform -Dgoals=deploy
 mvn clean site-deploy
 ```
 
+In case you get Permgen OutOfMemoryError : 
+```bash
+export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"; mvn clean site-deploy
+```
+
 As a result : 
 * Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
 * Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
