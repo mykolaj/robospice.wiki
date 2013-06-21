@@ -49,3 +49,6 @@ mvn clean deploy -P repository
 ```
 
 As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current version.
+
+## Update master branches of both lib and samples.
+
