@@ -27,7 +27,7 @@ The first mechanism is hard to put it place on Android as you can loose a reques
 The `SpiceManager` will let you add a listener to a request if such a request exists by using :
 1. `spiceManager.addListenerToPendingRequest`
 
-This will not execute any request, just add a listener. If no such request exists, it won't do anything.
+This will not execute any request, just add a listener to a potentially pending request. If no such request exists, it won't do anything, but if you use `PendingRequestListener`, then you will be notified of this "miss".
 
 ### How to get request's results from cache without triggering any network processing ?
 
