@@ -117,24 +117,24 @@ In your activity, or a base class if you use one (preferred), add the following 
     //------------------------------------------------------------------------
 
     public void refreshTweets() {
-        spiceManager.execute( new TweetJsonRequest(), JSON_CACHE_KEY, DurationInMillis.NEVER, new TweetRequestListener() );
+        spiceManager.execute( new TweetJsonRequest(), JSON_CACHE_KEY, DurationInMillis.ALWAYS_EXPIRED, new TweetRequestListener() );
     }
 ```
 
 *Note* : if you want to spice a fragment, a bug in support library r7 (on which depends RS) produces a wrong fragment life cycle. Please refer to [RS issue #96](https://github.com/octo-online/robospice/issues/96) for a proper work around.
 
 In the example above, you can see that the third argument passed to the `execute()` method is the constant
-`DurationInMillis.NEVER`.  Use this parameter to specify when data will be taken from the cache
+`DurationInMillis.ALWAYS_EXPIRED`.  Use this parameter to specify when data will be taken from the cache
 without invoking retrieval of new data from the network.  
 
 If you pass a long value, then it represents the
 maximum accepted age in milliseconds of cached data that a `SpiceManager` will accept.  
 
-The constant `DurationInMillis.ALWAYS` used in the above
+The constant `DurationInMillis.ALWAYS_RETURNED` used in the above
 example indicates that the client never considers a data in cache as expired, regardless of how recent it is.
 Data in cache will always be returned, a network call will only be made once.
 
-There is also a constant named `DurationInMillis.NEVER` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call, and you will never get the data in cache.
+There is also a constant named `DurationInMillis.ALWAYS_EXPIRED` which means that the data in cache will always be considered expired, regardless of how recent it is. Thus, the `SpiceRequest` will always perform a network call, and you will never get the data in cache.
 
 There are also constants that represent common time durations, such as `DurationInMillis.ONE_HOUR` and
 `DurationInMillis.ONE_WEEK` provided as helpers to write durations in milliseconds (i.e. `4 * DurationInMillis.ONE_MINUTE`).
@@ -144,7 +144,7 @@ There are also constants that represent common time durations, such as `Duration
 You will repeat this step for each different kind of request. Those steps are easy and intuitive :
 
 ```java
-//in its own Java file
+//Create a request in its own Java file, it should not an inner class of a Context
 public class TweetJsonRequest extends SpringAndroidSpiceRequest< ListTweets > {
 
     public TweetJsonRequest() {
@@ -158,8 +158,8 @@ public class TweetJsonRequest extends SpringAndroidSpiceRequest< ListTweets > {
 }
 ```
 
-As an inner class of your `Activity`, add a `RequestlListener` that will update your UI.
-Don't worry about memory leaks, RoboSpice manages your activity life cycle.
+As an inner class of your `Activity` (or other context), add a `RequestlListener` that will update your UI.
+Don't worry about memory leaks, RoboSpice manages your activity's life cycle.
 
 ```java
 //inner class of your spiced Activity
