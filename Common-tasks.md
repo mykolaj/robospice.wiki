@@ -1,5 +1,11 @@
 This document explains common tasks for contributors.
 
+## Preparing to release : 
+
+* check if new versions of plugins are available : mvn versions:display-dependency-updates
+* rebase all commits of release on master branch
+* Update changelog
+
 ## Releasing RoboSpice to Sonatype / Maven Central 
 
 ```bash
@@ -51,4 +57,3 @@ mvn clean deploy -P repository
 As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current version.
 
 ## Update master branches of both lib and samples.
-
