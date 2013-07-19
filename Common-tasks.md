@@ -21,8 +21,16 @@ If something goes bad with the site during release perform, skip the site phase 
 #perform the release
 mvn release:perform -Dgoals=deploy
 ```
+## Put release branch in release state
+```bash
+git checkout release
+git reset --hard <latest-release-tag>
+git push --force
+```
 
-## Creating Maven site and Javadocs and exporting them to GitHub's pages
+Next create ant repo branch and javadocs from this tag on release branch.
+
+## Creating Maven site and Javadocs and exporting them to GitHub's pages 
 
 **Note**: JAVA_HOME must point to a jdk 7 home, not 6.
 
