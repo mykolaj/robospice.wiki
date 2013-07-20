@@ -124,10 +124,7 @@ In your activity, or a base class if you use one (preferred), add the following 
 *Note* : if you want to spice a fragment, a bug in support library r7 (on which depends RS) produces a wrong fragment life cycle. Please refer to [RS issue #96](https://github.com/octo-online/robospice/issues/96) for a proper work around.
 
 In the example above, you can see that the third argument passed to the `execute()` method is the constant
-`DurationInMillis.ALWAYS_EXPIRED`.  Use this parameter to specify when data will be taken from the cache
-without invoking retrieval of new data from the network.  
-
-If you pass a long value, then it represents the
+`DurationInMillis.ALWAYS_EXPIRED`.  If you pass a long value here, then it represents the
 maximum accepted age in milliseconds of cached data that a `SpiceManager` will accept.  
 
 The constant `DurationInMillis.ALWAYS_RETURNED` used in the above
