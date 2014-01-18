@@ -201,7 +201,7 @@ Samples, on the other hands, don't constitute a whole but are strictly autonomou
 
 # Testing & Continuous Integration & Quality
 
-RoboSpice has over 140 tests. The RoboSpice team is focused on testing and testability. Robustness is our main goal. 
+RoboSpice has over 200 tests. The RoboSpice team is focused on testing and testability. Robustness is our main goal. 
 
 RoboSpice is under Continuous Integration at CloudBees. 
 All builds are monitored under PMD + Findbugs + Checkstyle to ensure maximum quality.
