@@ -22,7 +22,7 @@ If something goes bad with the site during release perform, skip the site phase 
 mvn release:perform -Dgoals=deploy
 ```
 
-WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. 
+WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. In that case, reset your git HEAD before the release and release again.
 
 ## Put release branch in release state
 ```bash
