@@ -68,3 +68,7 @@ mvn clean deploy -P repository
 As a result, you can browse [the repository branch on GitHub](https://github.com/octo-online/robospice/tree/repository) for current version.
 
 ## Update master branches of both lib and samples.
+
+## Announce release on Google + 
+
+Usually, a post is sent on G+ to let people know a new version is available. It contains the changelog, the release number and the hashtags #robospice, #android, #androiddev
