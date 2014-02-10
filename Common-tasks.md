@@ -11,7 +11,7 @@ This document explains common tasks for contributors.
 ```bash
 #prepare the release
 mvn release:prepare
-#perform the release
+#perform the release, read below before typing this
 mvn release:perform
 ```
 
@@ -21,6 +21,9 @@ If something goes bad with the site during release perform, skip the site phase 
 #perform the release
 mvn release:perform -Dgoals=deploy
 ```
+
+WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. 
+
 ## Put release branch in release state
 ```bash
 git checkout release
