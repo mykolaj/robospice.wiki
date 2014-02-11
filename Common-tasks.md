@@ -22,10 +22,12 @@ If something goes bad with the site during release perform, skip the site phase 
 mvn release:perform -Dgoals=deploy
 ```
 
-WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. In that case, `reset -- hard` your git HEAD to a commit before the release and release again.
+_**WARNING** : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). The artifact has to be released & cleared on sonatype, afterwards, you can procede with the rest of the release procedure. No need to wait for maven central real publishing, though it can a good idea for a first time, but there has never been any bug known once the artifact is released, Sonatype is highly reliable._
+
+_If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. In that case, `reset -- hard` your git HEAD to a commit before the release and release again._
 
 ## Put release branch in release state
-Be sure to have kept all commits on release branch, not to loos any README change for instance.
+Be sure to have kept all commits on release branch, not to loose any README change for instance.
 
 ```bash
 git checkout release
@@ -33,7 +35,7 @@ git reset --hard <latest-release-tag>
 git push --force
 ```
 
-Next create ant repo branch and javadocs from this tag on release branch.
+Next, to create ant repo branch and javadocs from this tag on release branch see below.
 
 ## Creating Maven site and Javadocs and exporting them to GitHub's pages 
 
