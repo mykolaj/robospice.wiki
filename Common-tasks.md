@@ -3,9 +3,9 @@ This document explains common tasks for contributors.
 ## Preparing to release : 
 
 * check if new versions of plugins are available : mvn versions:display-dependency-updates
-* rebase all commits of release on master branch
-* Update changelog
-
+* rebase all commits of release on master branch, it mostly contains README changes that we want to preserve.
+* Update changelog  Keeping up to date is really a life saver when releasing in a professional way.
+ 
 ## Releasing RoboSpice to Sonatype / Maven Central 
 
 ```bash
@@ -22,9 +22,11 @@ If something goes bad with the site during release perform, skip the site phase 
 mvn release:perform -Dgoals=deploy
 ```
 
-WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. In that case, reset your git HEAD before the release and release again.
+WARNING : when the artifact is deployed on sonatype, you MUST finish all the release cycle on sonatype (a dialog will ask you to confirm twice). If you create the javadoc, or deploy on the repo branch, it will also update the artifact on sonatype and you will end up with a completely messed artifact that can't be released on central. In that case, `reset -- hard` your git HEAD to a commit before the release and release again.
 
 ## Put release branch in release state
+Be sure to have kept all commits on release branch, not to loos any README change for instance.
+
 ```bash
 git checkout release
 git reset --hard <latest-release-tag>
@@ -62,6 +64,8 @@ As a result, you can browse [the SNAPSHOTS repository of RoboSpice on Sonatype's
 
 Usually, you want to put release branch on a non-snapshot release tag before executing the following command line : 
 ```bash
+git checkout release
+git reset --hard <latest-release-tag>
 mvn clean deploy -P repository
 ```
 
@@ -71,4 +75,6 @@ As a result, you can browse [the repository branch on GitHub](https://github.com
 
 ## Announce release on Google + 
 
-Usually, a post is sent on G+ to let people know a new version is available. It contains the changelog, the release number and the hashtags #robospice, #android, #androiddev
+Usually, a post is sent on G+ to let people know a new version is available. It contains the changelog, the release number and the hashtags #robospice, #android, #androiddev. All main contributors, and ideally all release related contributors, should be CC'ed.
+
+
