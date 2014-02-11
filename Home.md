@@ -33,6 +33,7 @@ Here, you'll find everything you *always* wanted to know about RoboSpice :
 * [Continuous Integration on a Travis server](https://travis-ci.org/octo-online/robospice/builds)
 * [Quality analysis on Sonar's Nemo instance](http://nemo.sonarsource.org/dashboard/index/504442)
 * [Google Discussion Group about RoboSpice usage](https://groups.google.com/forum/?fromgroups#!forum/robospice)
+* [Stack Over Flow section about RoboSpice](http://stackoverflow.com/questions/tagged/robospice)
 
 
 ### Samples apps
