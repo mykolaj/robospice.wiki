@@ -59,8 +59,8 @@ export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"; mvn clean site-deploy
 ```
 
 As a result : 
-* Maven site can be browsed at : http://octo-online.github.com/robospice/site/latest/index.html
-* Javadoc can be browsed at :http://octo-online.github.com/robospice/site/latest/apidocs/index.html
+* Maven site can be browsed at : http://stephanenicolas.github.com/robospice/site/latest/index.html
+* Javadoc can be browsed at :http://stephanenicolas.github.com/robospice/site/latest/apidocs/index.html
 
 ## Deploying artefacts to repository branch on GitHub for ant users
 
