@@ -1,6 +1,4 @@
-#Setup for Maven users
-
-Browse [our gradle samples](https://github.com/octo-online/RoboSpice-samples) to find out how to use RoboSpice and its extension modules.
+Browse [our gradle samples](https://github.com/octo-online/RoboSpice-samples/tree/gradle) to find out how to use RoboSpice and its extension modules.
 
 Latest version of RoboSpice and extension modules can be found on [maven central](http://search.maven.org/#search%7Cga%7C1%7Crobospice).
 
