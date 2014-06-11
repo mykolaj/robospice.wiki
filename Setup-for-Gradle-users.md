@@ -49,7 +49,7 @@ where x.y.z is the latest gson version.
 
 ```groovy
 compile('org.simpleframework:simple-xml:x.y.z') {
-  exclude module: 'xpp3',
+  exclude module: 'xpp3'
   exclude group: 'stax'
 }
 ```
@@ -72,7 +72,7 @@ The RoboSpice Google Http Java Client module uses [3 optional dependencies](http
 
 ```groovy
 compile('com.google.http-client:google-http-client-jackson:x.y.z') {
-  exclude module: 'xpp3',
+  exclude module: 'xpp3'
   exclude group: 'stax'
 }
 ```
@@ -81,7 +81,7 @@ compile('com.google.http-client:google-http-client-jackson:x.y.z') {
 
 ```groovy
 compile('com.google.http-client:google-http-client-jackson2:x.y.z') {
-  exclude module: 'xpp3',
+  exclude module: 'xpp3'
   exclude group: 'stax'
 }
 ```
@@ -90,7 +90,7 @@ compile('com.google.http-client:google-http-client-jackson2:x.y.z') {
 
 ```groovy
 compile('com.google.http-client:google-http-client-gson:x.y.z') {
-  exclude module: 'xpp3',
+  exclude module: 'xpp3'
   exclude group: 'stax'
 }
 ```
