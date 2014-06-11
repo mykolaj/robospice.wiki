@@ -21,6 +21,8 @@ How to contribute to RoboSpice ?
 
 Follow the usual workflow of GitHub : fork and pull requests, comment your code, add tests. 
 
+*We appreciate that all PR pass all checks and tests, even add tests if possible. Please also squash all your commits into a single one in order to ease merging and code review.*
+
 What can I do to contribute ?
 =============================
 
