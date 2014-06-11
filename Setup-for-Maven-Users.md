@@ -206,6 +206,10 @@ To use it under maven add this dependency to your `pom.xml` file:
 </dependency>
 ```
 
+##Special note on Jackson 2 
+
+If you intend to use Jackson 2 and want to get an app that is compatible with Android SDK 8, you must not upgrade after version 2.2.3 of Jackson 2. After this, Jackson 2 is only compatible with Android SDK 9+.
+
 ##What's next ?
 
 
