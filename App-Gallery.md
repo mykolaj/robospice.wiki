@@ -5,7 +5,7 @@ If you want to add your app, please provide us with the name of your app and its
 <table>
     <tr>
         <td width="72" align="center">
-            <a title="Facebook Messenger" href="http://market.android.com/details?id=com.facebook.orca" rel="nofollow"><img src="http://donnfelker.github.com/roboguice/images/app-icons/fb-messenger.png" width="72" height="72"></a><br>
+            <a title="Фильмы Stream" href="https://play.google.com/store/apps/details?id=ru.stream.droid" rel="nofollow"><img src="https://lh6.ggpht.com/AlcRqhx9OMQ4HDnczj0BxrJGzUWMJ89ZxvD1Mp2a5so1ukmFp6_GrvEGA1yJvz9tfg=w300-rw" width="72" height="72"></a><br>
             <br>
             Facebook Messenger
         </td>
