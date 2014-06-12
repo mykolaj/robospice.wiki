@@ -1,10 +1,8 @@
-Here you can find a non-exhaustive list of apps that use RoboSpice. 
+### Top apps using RoboSpice
 
-If you want to add your app, please provide us with : 
-* the name of your app
-* a url of its icon
-* its url on a market, 
-via the mailing list of RoboSpice, with the following subject [RS Gallery].
+RoboSpice is used on more than [27 millions devices](http://www.appbrain.com/stats/libraries/details/robospice/robospice) !
+
+Here you can find a non-exhaustive list of apps that use RoboSpice :
 
 <table>
     <tr height="72">
@@ -52,3 +50,9 @@ via the mailing list of RoboSpice, with the following subject [RS Gallery].
         </td>
     </tr>
 </table>
+
+If you want to add your app, please provide us with : 
+* the name of your app
+* a url of its icon
+* its url on a market, 
+via the [mailing list of RoboSpice](https://groups.google.com/forum/#!forum/robospice), with the following subject *[RS Gallery]*.
