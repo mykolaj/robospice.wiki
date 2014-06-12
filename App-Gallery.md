@@ -29,4 +29,26 @@ via the mailing list of RoboSpice, with the following subject [RS Gallery].
             Nike+ Running
         </td>
     </tr>
+    <tr height="72">
+        <td style="width:72px" align="center">
+            <a title="Wanelo Shopping" href="https://play.google.com/store/apps/details?id=com.wanelo.android" rel="nofollow"><img src="http://lh6.ggpht.com/_PpWshNy_8bwIyuy5B8IDocIKv1cg5-gI6lBaakvzieEnQUECdR1Z4rrH7ymdC8ezsYgemBtVVmELJgdYJQMUU-x" width="72" height="72"></a><br>
+            <br>
+            Wanelo Shopping
+        </td>
+        <td style="width:72px" align="center">
+            <a title="Le Monde.fr" href="https://play.google.com/store/apps/details?id=com.lemonde.androidapp" rel="nofollow"><img src="http://lh5.ggpht.com/mmknV8knXRbjNq4axg-qjIld3uP6RpxLY00v-Ybgga6p-ejq_ufFxrEwa3Vg2QPt6mtoDRSOliTUwkYcVhkXAf0" width="72" height="72"></a><br>
+            <br>
+            Le Monde.fr
+        </td>
+        <td style="width:72px" align="center">
+            <a title="Myntra" href="https://play.google.com/store/apps/details?id=com.myntra.android" rel="nofollow"><img src="http://lh4.ggpht.com/c-nQELhddeKLuKX5C_TlYKj33fpdKoGDjc93Y9-TERrtFVG_OTV5rD1_9hJ4qEBTCcW2ApgIhOPs7UhYQRuzKA" width="72" height="72"></a><br>
+            <br>
+            Myntra
+        </td>
+        <td style="width:72px" align="center">
+            <a title="Lamoda.ru" href="https://play.google.com/store/apps/details?id=com.lamoda.lite" rel="nofollow"><img src="http://lh5.ggpht.com/EPDhu2_kTVQSP5ffe4qH10kUWfzit50xrWS8NlDQgUOueO7V_Xu6lqLXMS7oCfZMYGwdpelNSojxwwwV1z6djeo" width="72" height="72"></a><br>
+            <br>
+            Lamoda.ru
+        </td>
+    </tr>
 </table>
