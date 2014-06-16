@@ -190,6 +190,12 @@ private class ListFollowersRequestListener implements RequestListener<FollowerLi
 
 Both methods will be executed inside the UI thread, RoboSpice handles this for you.
 
+####Notes on fragments life cycle
+
+Fragments are a bit more difficult to handle in Android. You should take care of two additional things when using a `SpiceManager` within a `Fragment` : 
+* check if `SpiceManager.isStarted()` before stopping it as the fragment can be stopped before being started in some cases.
+* in your listeners, check if the `Fragment.isAdded()` before performing any manipulations on views as the fragment views can be destroyed before `onStop` is called in a Fragment.
+
 ###<a id="define-pojo-classes"></a>Define POJO classes
 
 In this example, we used the following POJOs to receive a list of Tweets using Json via Jackson : 
