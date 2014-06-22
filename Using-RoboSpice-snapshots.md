@@ -1,4 +1,6 @@
-Just add this configuration to your pom : 
+### Maven
+
+Add this configuration to your pom : 
 
 ```xml
      <repositories>
@@ -9,4 +11,14 @@ Just add this configuration to your pom :
          <snapshots><enabled>true</enabled></snapshots>
        </repository>
      </repositories>
+```
+
+### Gradle
+
+Add this configuration to your `build.gradle` file, in the `dependencies` block:
+
+```groovy
+
+maven { url "https://oss.sonatype.org/content/repositories/snapshots/" }
+
 ```
