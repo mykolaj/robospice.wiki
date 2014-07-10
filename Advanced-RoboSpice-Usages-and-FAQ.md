@@ -67,4 +67,16 @@ If you want to turn it off just put this line of code in your `SpiceManager` sub
 ```
 Ln.getConfig().setLoggingLevel(Log.ERROR);
 ```
+
+### I get a `ConcurrentModificationException` in RequestProcessor !
+
+This is not an issue and has been investigated a lot via issue #91. 
+
+If you get this exception, it is highly probable that you are either : 
+* cancelling a request
+* stopping the `SpiceManager`
+
+from within a request listener's callback method. And you simply can't do this. That's not an RS design problem but more a limitation of java language itself : while iterating through the synchronized set of listeners associated to a request, this set of listeners can't be modified. 
+
+A workaround could have been to use an `CopyOnWriteArray` but it comes with performance penalty. Moreover, there is no reason to stop the `SpiceManager` after a request is complete: RS does it automatically for you, it will shutdown once there are no requests to execute and restart if a new request is executed.
  
