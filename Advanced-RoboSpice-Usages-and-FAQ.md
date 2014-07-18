@@ -76,7 +76,7 @@ Ln.getConfig().setLoggingLevel(Log.ERROR);
 
 ### I get a `ConcurrentModificationException` in RequestProcessor !
 
-This is not an issue and has been investigated a lot via issue #91. 
+This is not an issue and has been investigated a lot via issue [#91](https://github.com/stephanenicolas/robospice/issues/91). 
 
 If you get this exception, it is highly probable that you are either : 
 * cancelling a request
