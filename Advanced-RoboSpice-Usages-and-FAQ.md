@@ -1,5 +1,11 @@
 This page is dedicated to explain advanced RoboSpice usages and answer frequently asked questions
 
+### Which Android SDK is RoboSpice compatible with ?
+
+Since 1.4.13, RS is officially compatible from SDK 10+. We drop support for SDK 8 & 9. Though a "best effort" help will be provided to/by the community. The main cause is that Android emulator < 10 is not available anymore, thus we lost CI testing capacity and can't guarantee test passing anymore.
+
+Before 1.4.13, RS is compatible with your granpa's phone : SDK 8+.
+
 ### Is request processing multi-threaded ?
 
 Yes, override `SpiceService.getThreadCount()` to change the number of threads used to process requests. Defaults to 1.
