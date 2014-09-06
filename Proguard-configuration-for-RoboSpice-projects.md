@@ -122,8 +122,6 @@ A more efficient result might be obtained by limiting the application of such op
 * [OrmLite Android Users, December 2011](https://groups.google.com/forum/?fromgroups=#!topic/ormlite-android/Q_1BDKDBLdw)
 * [StackOverflow, March 2012](http://stackoverflow.com/questions/9853096/proguard-with-ormlite-on-android)
 
-Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
-
 Using Retrofit 
 ==============
 
@@ -134,3 +132,7 @@ Using Retrofit
 ```
 
 see https://github.com/stephanenicolas/robospice/issues/336.
+
+----
+
+Thanks to [Vincent Lemeunier](https://plus.google.com/104035429030677736994/posts) for helping us building this page.
