@@ -15,7 +15,7 @@ Add this configuration to your pom :
 
 ### Gradle
 
-Add this configuration to your `build.gradle` file, in the `dependencies` block:
+Add this configuration to your `build.gradle` file, in the `repositories` block:
 
 ```groovy
 
