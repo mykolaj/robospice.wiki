@@ -1,9 +1,9 @@
 ### Top apps using RoboSpice
 
 <div class='appbrain_sdkwidget' data-format="large" data-counts="true">
-    <a href='http://www.appbrain.com/stats/libraries/details/applift/applift' target="_blank" 
+    <a href='http://www.appbrain.com/stats/libraries/details/robospice/robospice' target="_blank" 
     style='font-size: 11px; color: #555; font-family: Arial, sans-serif;'>
-        Top apps using AppBrain AppLift
+        Top apps using RoboSpice
     </a>
 </div>
 <script type='text/javascript' language='javascript' src='http://www.appbrain.com/api/api.nocache.js'></script>
