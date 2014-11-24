@@ -1,6 +1,14 @@
 ### Top apps using RoboSpice
 
-RoboSpice is used on more than [27 millions devices](http://www.appbrain.com/stats/libraries/details/robospice/robospice) !
+<div class='appbrain_sdkwidget' data-format="large" data-counts="true">
+    <a href='http://www.appbrain.com/stats/libraries/details/applift/applift' target="_blank" 
+    style='font-size: 11px; color: #555; font-family: Arial, sans-serif;'>
+        Top apps using AppBrain AppLift
+    </a>
+</div>
+<script type='text/javascript' language='javascript' src='http://www.appbrain.com/api/api.nocache.js'></script>
+
+RoboSpice is used on more than [42 millions devices](http://www.appbrain.com/stats/libraries/details/robospice/robospice) !
 
 Here you can find a non-exhaustive list of apps that use RoboSpice :
 
