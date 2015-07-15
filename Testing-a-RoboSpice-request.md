@@ -41,7 +41,7 @@ public class SpringAndroidRequestTest extends InstrumentationTestCase {
 
 	public void test_loadDataFromNetwork() throws Exception {
 		SpringAndroidSpiceService service = new MyService();
-                springAndroidRequest.setRestTemplate( service.createRestTemplate() );
+		springAndroidRequest.setRestTemplate( service.createRestTemplate() );
 		Cat catReturned = springAndroidRequest.loadDataFromNetwork();
 		assertTrue(catReturned.getName().equals("Garfield"));
 	}
